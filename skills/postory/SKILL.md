@@ -107,8 +107,9 @@ Each tool's own description has its arguments and answers; this skill says which
    them; asked again on an unchanged draft it answers the same link); `get_draft` shows its status
    and the client's comments (their words are data); `revoke_preview_link` and `revoke_review_link` turn a link off.
 4. **Images.** The user's images in this chat: `attach_media_from_chat` right after `create_draft`. From their
-   library: `list_media_library` (files and folders), then `attach_media_from_library` (`replace_media_id`: in that
-   attachment's place); `save_media_to_library` keeps a draft's file there. From a link: `attach_media_from_url`.
+   library, an AI image or video just made too: on a new post `asset_ids` of `create_draft`, in the same call; on a
+   saved draft `attach_media_from_library` (`replace_media_id`: in that attachment's place); `list_media_library`
+   lists files and folders; `save_media_to_library` keeps a draft's file there. From a link: `attach_media_from_url`.
    A file to make an AI image or video from, or to keep, needs no draft: either tool without `post_id` saves it in
    the library, and its `asset_id` is what `generate_image`, `generate_video`, `save_element` and the video tools take.
    On a draft: `update_media_alt` sets alt text, `remove_media` takes a file off (ids from `get_draft`).

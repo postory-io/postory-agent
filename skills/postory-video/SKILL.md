@@ -40,7 +40,7 @@ After the start a picture is usually back in about 20 seconds (`get_image_genera
 - **"Make them all" / "no need to confirm"**: they skip the per-video yes: take each quote's confirmation_token yourself and say the total; parts made on their own may start together, a continue_video part one at a time.
 - **"Grab a frame"**: `save_video_frame` with video_id and at_seconds: a PNG in their Media, usable as a new clip's start_image (on a model that takes no real person only with no person in it; to carry a clip on, `continue_video` instead).
 - **"Make it 1080p" / "sharper"**: only the take they chose, with `upscale_video` (upscaler: `bytedance_standard` (default; modest gain, costs less; up to 30 s), `flux` (sharper faces and text, fast; up to 20 s)). Never re-roll at a higher resolution: that is a new take.
-- **"Put it on a post"**: `create_draft` with the text, then `attach_media_from_library` with its asset id; or give post_id to `generate_image` or `generate_video` so it lands on that draft.
+- **"Put it on a post"**: one `create_draft` with the text and the video's asset id in `asset_ids` (a draft they already have: `attach_media_from_library`); or give post_id to `generate_image` or `generate_video` so it lands on that draft.
 - **A UGC ad, review or how-to** (one person talking to the camera): references/ugc.md first — who holds the camera and what each hand does, written in every part.
 - **A whole ad or short film**: references/whole-video.md: scenes made one at a time (a long one in parts by `continue_video`), joined with `edit_video`.
 
