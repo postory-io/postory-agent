@@ -4,7 +4,7 @@ A UGC video (founder 12-10): one ordinary person talking to the camera as if the
 
 Who holds the camera — decide it, write it in the hero line and in every part's camera line, the same word for word. By default not a selfie (a phone on a stand or a friend filming); a selfie where the story fits one or they ask for it:
 - Selfie: she holds the phone in her right hand at arm's length; that hand and the phone never show, the frame moves a little with her arm. She has one free hand, the left: write what it does in every part.
-- Phone on a stand (propped on the table, a tripod): the camera does not move; both hands free, and each part still says what each hand does.
+- Phone on a stand: write what the camera sees, not the phone — "a still frame at her eye level, about a metre away": a phone, stand or tripod named in the prompt is drawn into the shot. Both hands free, and each part still says what each hand does.
 - A friend films: handheld from about a metre away, both her hands free, the friend never seen or heard.
 In every part, each hand: "Her right hand holds the phone; her left hand rests on the MacBook's trackpad." A hand with nothing written does something the model invents.
 
