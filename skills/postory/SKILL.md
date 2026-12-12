@@ -69,15 +69,18 @@ Each tool's own description has its arguments and answers; this skill says which
    the instructions the user saved in Postory; apply them to the text yourself. `generate_image` takes `skill` too.
    Postory's own Video Director (`built_in` in `list_skills`) writes video scripts and prompts: read it, and a part
    it lists (`part`), before the first step of a video with a person, a product or several shots: it makes the
-   character and the place first (`generate_image` with `skill` `create-character` / `create-location`).
+   character and the place first (`generate_image` with `skill` `create-character` / `create-location`), then the
+   character's voice with `generate_voice`, on the ElevenLabs or MiniMax the user connected to Postory (none connected:
+   it answers the links to connect one).
    `save_skill` creates or changes one (its cover: `cover_asset_id`, an image of `list_media_library`; `""` removes
    it), `delete_skill` removes one (only when the user asks). **Elements** ("write
    about @our-app"): `list_elements` gives the items the user saved in Postory, each an `@slug` with a category, a
    text and up to 4 files. An `@slug` of theirs stands for the item's `text`; its images go on a draft with
    `attach_media_from_library`. A character's own `voice` goes into every video of it by itself (never ask
-   which voice); its `locations` are only offered — a scene with no place named: ask which, or offer a new one.
+   which voice); its `locations` are only offered — a scene with no place named: ask which, or offer a new one;
+   its `props` (its clothes and things) go in only when the words mean one, by its `@slug`.
    `save_element` creates or changes one (files by `list_media_library` ids; links: `voice`, `locations`,
-   `characters`), `delete_element` removes one, its images stay in the library (only when the user asks). **AI instructions**
+   `props`, `characters`), `delete_element` removes one, its images stay in the library (only when the user asks). **AI instructions**
    (Settings → AI instructions and each account's page): `get_instructions` shows them, each account's bio,
    writing profile and posting language too; `update_instructions` changes only the fields sent (only when the
    user asks). **Notifications** (Settings → Notifications): `get_me`'s `notifications` shows which Postory emails

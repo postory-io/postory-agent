@@ -3,7 +3,20 @@
   "mcpServers": {
     "postory": {
       "type": "streamable-http",
-      "url": "https://postory.io/mcp"
+      "url": "https://postory.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://postory.io/mcp/authorize",
+            "tokenUrl": "https://postory.io/mcp/token",
+            "registrationUrl": "https://postory.io/mcp/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }

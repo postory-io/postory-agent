@@ -83,7 +83,10 @@ def video_accessible(url):
 
 def validate(manifest, mcp, *, allow_missing_video=False):
     portable_schema(manifest)
-    portable_schema(mcp)
+    # OpenAI reads OAuth from a server's extensions, which the portable schema
+    # refuses: check the rest against it, then the auth block below.
+    portable_schema({**mcp, "mcpServers": {name: {k: v for k, v in entry.items() if k != "extensions"}
+                                           for name, entry in mcp["mcpServers"].items()}})
     require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", manifest["name"])
             and len(manifest["name"]) <= 64, "Invalid submission package name")
     require(re.fullmatch(r"\d+\.\d+\.\d+", manifest["version"]), "Use a semantic version")
@@ -114,6 +117,11 @@ def validate(manifest, mcp, *, allow_missing_video=False):
     require(not server.get("headers"), "Do not package authentication headers")
     require(server["url"] == "https://postory.io/mcp",
             "Use Postory's canonical OAuth-discoverable endpoint")
+    auth = server.get("extensions", {}).get("com.openai", {}).get("auth", {})
+    require(auth.get("type") == "oauth", "The portal refuses a server with no declared OAuth auth.type")
+    require(auth.get("client") == {"mode": "dcr"}, "ChatGPT registers itself: no client id or secret is packaged")
+    for key in ("authorizationUrl", "tokenUrl", "registrationUrl"):
+        https(auth.get(key), key)
     review = ext["review"]
     cases = review["test_cases"]
     for kind, count in (("positive", 5), ("negative", 3)):

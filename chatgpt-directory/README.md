@@ -21,15 +21,12 @@ listing limits, 5/3 review cases, icon dimensions, and included paths. Only dedu
 are packaged; stray assets and dotfiles are excluded. It does not replace portal validation or
 real web/mobile test runs.
 
-The app name is Postory; the publisher is Vadym Petryshyn, matching the approved individual verification. The
-directory derives its publisher name from the verified identity selected during upload. A company publisher needs
-business verification.
+The app name is Postory; the publisher is JDG Vadym Petryshyn, the business identity OpenAI verified (the portal
+offered no individual one). The directory takes its publisher name from the identity selected at upload.
 
-For the remote server, select **With MCP** and **OAuth / Dynamic Client Registration**. Postory advertises OAuth
-endpoints and its registration endpoint through discovery; no client ID, secret, token, or headers are packaged.
-The current OpenAI authentication-extension example conflicts with the portable MCP 1.0.0 schema, which rejects
-server extensions. This package keeps the canonical portable schema valid and uses discovery; verify the imported
-OAuth settings in the portal after upload rather than claiming the untested import already passed.
+`mcp.json` declares OAuth with dynamic client registration under the server's `extensions["com.openai"].auth`, which
+the portal requires and the portable MCP 1.0.0 schema refuses; `validate.py` checks that block itself and the rest
+against the schema. No client ID, secret, token or headers are packaged.
 
 Process and current evidence: `agentOS/domains/integrations/docs/directories.md`.
 Official field reference: https://developers.openai.com/plugins/deploy/submission
