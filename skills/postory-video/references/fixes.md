@@ -19,7 +19,7 @@ Find the sentence: write down what the model drew, find the words or the picture
 | Too slow | Too many beats | Fewer, shorter stages |
 | Words nobody wrote | A sound description read aloud | Reword the sound |
 | Refused: may be related to copyright | A photorealistic person or a known look with no reference | A drawn reference Element, another look, or Grok Imagine Lite |
-| Refused: a real person's photo | The model takes none | Grok Imagine Lite with the photo as the start frame |
+| Refused: a real person's photo | The model takes none | HappyWan with the photo as a reference, or Grok Imagine Lite with it as the start frame |
 
 - The same note twice means the kind of fix is wrong: if you changed words, change the picture or the clock.
 - They love the take but not the ending: trim it (`edit_video`) just before the unwanted part. A new ending: trim it just before, then a still of the last kept second (`save_video_frame`) as the next clip's start_image with only what happens next (on a model that takes no real person only with no person in it), then join; an ending they like with more to come: `generate_video` with continue_video the whole take (clips of the same model, shape and resolution).
