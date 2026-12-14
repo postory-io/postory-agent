@@ -28,8 +28,8 @@ Who takes what (cheapest first) — a model the chosen one cannot replace for a 
 Any model: a start or end frame and reference photos, videos or audio never go together (beside a frame they are left out). Parts of one video (continue) and clips to join stay on one model, shape and resolution.
 
 Upscale to 1080p (the same take, sharper; sound kept):
-- ByteDance Standard (bytedance_standard): A modest quality boost, super cheap. Clips up to 30 s.
-- Flux Upscale (flux): The best quality, fast: faces and text come out sharpest. Clips up to 20 s.
+- ByteDance Standard (bytedance_standard): A modest quality boost, super cheap. Clips up to 180 s (over 30 s split into parts and joined back).
+- Flux Upscale (flux): The best quality, fast: faces and text come out sharpest. Clips up to 120 s (over 20 s split into parts and joined back).
 
 Change inside a video (the same clip, its motion and sound kept; one change per run, say what stays):
 - FLUX Video Edit (flux): Change what your words say: add, remove or swap a thing, restyle the scene. Cheap. Clips 1-15 s, words only.
@@ -43,7 +43,7 @@ Image models (default Seedream 5.5; each takes up to 3 photos):
 - FLUX 3.1 Image (`black-forest-labs/flux-3-1-image`): 1K/2K/4K
 Seedream 5.5 draws fine detail large and keeps a face from a photo; FLUX 3.1 Image is the cheapest and fastest, spells words and edits cleanly: drafts, many tries; GPT Image 2.6 for words on the picture and fine edits; Nano Banana 3 a strong all-rounder; Grok Imagine Image 2.0 another look. For the first picture of something that matters, offer to try one prompt on two or more and let them pick.
 
-Edits (free, no AI): join, trim, cut out or replace parts of their videos, up to 10 parts. The clips are copied, never re-encoded, so only clips of the same frame size and format join: clips from one model at one shape and resolution. A start moves to the nearest key frame.
+Edits (free, no AI): join, trim, cut out or replace parts of their videos, up to 10 parts. The clips keep their quality, and only clips of the same frame size and format join: clips from one model at one shape and resolution. A cut falls within half a second of the second asked.
 Elements: a name, an @name, a category (character, prop, location, brand, voice, other), a text and up to 4 files. @name in an image or video prompt brings its files; a brand is a style, not an object; a voice is one audio sample (MP3 or WAV, 2-15 s) that a model taking reference audio speaks in, the other models only its text.
 Sound: a hero's voice is made with `generate_voice`. Postory makes no music or long voice-over itself: a file they have (from ElevenLabs, Suno or anywhere), uploaded to their Postory Media, is used as it is. Then either lay it over a finished video (`edit_video` with audio, free: replace its sound, under it for music, over it for a voice-over) or give it as reference audio to a model that takes it: the clip is made to that voice or music, lips synced.
 Continuing a clip from its end (`generate_video` with continue_video): each model's line says how it carries a clip on.

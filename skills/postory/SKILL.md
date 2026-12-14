@@ -180,9 +180,10 @@ Charged only for an image made. A new video clip: `generate_video`, the same two
 (tell the user the price and how long it takes, `takes`); `pending` with no `card_note`: `get_video_generation` again
 until it is done.
 Join, trim or cut the user's videos: `edit_video` (parts in order, each a library or draft video, whole or its
-seconds `start`-`end`; free, no confirmation; copied, never re-encoded: a start moves to the nearest key frame,
+seconds `start`-`end`; free, no confirmation; cut within half a second of the second asked;
 videos of another frame size, sound or codec end `failed`).
 A video below 1080p recreated in 1080p: `upscale_video` (paid, the same two calls; the price of every upscaler).
+A long one is split, made in `parts` and joined back: tell the user `split_note` with the price before their yes.
 Something inside a video changed, its motion and sound kept (swap, add, remove, restyle; a photo of who or what
 goes in): `change_video` (paid, the same two calls; `flux` words only, `kling` with photos).
 An AI image or video just made goes on a post like a library file: on a new post `asset_ids` of `create_draft`, in
