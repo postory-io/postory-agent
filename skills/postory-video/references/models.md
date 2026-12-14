@@ -40,7 +40,8 @@ Image models (default Seedream 5.5; each takes up to 3 photos):
 - GPT Image 2.6 (`openai/gpt-image-2.6-flare`): 1K
 - Grok Imagine Image 2.0 (`x-ai/grok-imagine-image-2.0`): 1K/2K
 - Seedream 5.5 (`bytedance-seed/seedream-5-5`): 2K
-Seedream 5.5 is the cheapest and the largest picture and keeps a face from a photo; GPT Image 2.6 for words on the picture and fine edits; Nano Banana 3 a strong all-rounder; Grok Imagine Image 2.0 another look. For the first picture of something that matters, offer to try one prompt on two or more and let them pick.
+- FLUX 3.1 Image (`black-forest-labs/flux-3-1-image`): 1K/2K/4K
+Seedream 5.5 draws fine detail large and keeps a face from a photo; FLUX 3.1 Image is the cheapest and fastest, spells words and edits cleanly: drafts, many tries; GPT Image 2.6 for words on the picture and fine edits; Nano Banana 3 a strong all-rounder; Grok Imagine Image 2.0 another look. For the first picture of something that matters, offer to try one prompt on two or more and let them pick.
 
 Edits (free, no AI): join, trim, cut out or replace parts of their videos, up to 10 parts. The clips are copied, never re-encoded, so only clips of the same frame size and format join: clips from one model at one shape and resolution. A start moves to the nearest key frame.
 Elements: a name, an @name, a category (character, prop, location, brand, voice, other), a text and up to 4 files. @name in an image or video prompt brings its files; a brand is a style, not an object; a voice is one audio sample (MP3 or WAV, 2-15 s) that a model taking reference audio speaks in, the other models only its text.
