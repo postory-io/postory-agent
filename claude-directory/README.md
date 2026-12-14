@@ -7,7 +7,8 @@ shows you the text and asks; scheduled posts go out later with no further questi
 
 ## Set up
 
-1. Make a free account at [postory.io](https://postory.io) and connect your social accounts.
+1. Make an account at [postory.io](https://postory.io), start a plan or the 7-day free trial (a card is needed, nothing
+   is charged for 7 days) and connect your social accounts. Without a plan or trial Claude can only write drafts.
 2. Install this plugin, then sign in when Claude asks you to (in Claude Code: `/mcp`, choose Postory, Authenticate)
    and pick what Claude may do.
 
@@ -25,4 +26,5 @@ shows you the text and asks; scheduled posts go out later with no further questi
 - Guide: <https://postory.io/features/mcp>. Support: support@postory.io.
 - Privacy: <https://postory.io/privacy-policy>. Terms: <https://postory.io/terms>.
 
-Publishing, AI writing by Postory and data refreshes use Postory credits; saving a draft is free.
+Posting comes with your plan (some posts on X also use credits). AI writing by Postory and data refreshes use Postory
+credits; saving a draft is free.

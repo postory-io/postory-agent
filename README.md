@@ -18,7 +18,8 @@ Install the Postory plugin for this agent from https://github.com/vadympetryshyn
 ```
 
 The agent picks the right commands for itself. When it is done, sign in to Postory in the browser once (the agent tells you
-how); you need a free [Postory](https://postory.io) account with your social accounts connected.
+how). You need a [Postory](https://postory.io) account on a plan or its 7-day free trial (a card is needed, nothing is
+charged for 7 days), with your social accounts connected. Without a plan or trial your agent can only write drafts.
 
 ## Sign in once
 
