@@ -177,7 +177,8 @@ the `confirmation_token` (it goes on the draft part `post_id`, or the library); 
 In an app that shows Postory's cards, the card shows the price, the progress and the finished file:
 end your turn once it is started. To change the user's own image, or draw in the look of one, pass its id in `images` or `example_images`.
 Charged only for an image made. A new video clip: `generate_video`, the same two calls
-(tell the user the price and that it takes 1-5 minutes); `pending`: `get_video_generation` again until it is done.
+(tell the user the price and how long it takes, `takes`); `pending` with no `card_note`: `get_video_generation` again
+until it is done.
 Join, trim or cut the user's videos: `edit_video` (parts in order, each a library or draft video, whole or its
 seconds `start`-`end`; free, no confirmation; copied, never re-encoded: a start moves to the nearest key frame,
 videos of another frame size, sound or codec end `failed`).
