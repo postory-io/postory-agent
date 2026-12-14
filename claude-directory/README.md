@@ -1,0 +1,28 @@
+# Postory for Claude
+
+Your AI social media studio, run from Claude. Postory keeps your X, Threads, Bluesky, LinkedIn, Instagram, Facebook,
+YouTube, Pinterest, Mastodon and Telegram accounts, drafts, calendar and media library; Claude plans, writes,
+schedules and publishes for you, answers the replies and reads your stats. Before publishing now or sending replies it
+shows you the text and asks; scheduled posts go out later with no further question, and you can cancel them.
+
+## Set up
+
+1. Make a free account at [postory.io](https://postory.io) and connect your social accounts.
+2. Install this plugin, then sign in when Claude asks you to (in Claude Code: `/mcp`, choose Postory, Authenticate)
+   and pick what Claude may do.
+
+## Try
+
+- "Draft five posts about our launch and schedule them on weekday mornings next week."
+- "What is on my Postory calendar this week?"
+- "Which of my posts did best in the last 30 days, and what should I post next?"
+- `/postory:plan-week`, `/postory:reply-inbox`, `/postory:daily-brief`
+
+## Help
+
+- No Postory tools: the sign-in step above is not done yet.
+- An account needs reconnecting: ask Claude for the connect link.
+- Guide: <https://postory.io/features/mcp>. Support: support@postory.io.
+- Privacy: <https://postory.io/privacy-policy>. Terms: <https://postory.io/terms>.
+
+Publishing, AI writing by Postory and data refreshes use Postory credits; saving a draft is free.

@@ -1,0 +1,30 @@
+{
+  "name": "postory",
+  "displayName": "Postory",
+  "version": "0.2.168",
+  "description": "Your AI social media studio: write, schedule and publish posts to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon and Telegram from Claude, answer replies and read your stats through Postory's MCP server.",
+  "documentationUrl": "https://postory.io/features/mcp",
+  "author": {
+    "name": "Postory",
+    "url": "https://postory.io"
+  },
+  "homepage": "https://postory.io/features/mcp",
+  "repository": "https://github.com/vadympetryshyn/postory-agent",
+  "license": "UNLICENSED",
+  "keywords": [
+    "postory",
+    "social media",
+    "x",
+    "twitter",
+    "threads",
+    "bluesky",
+    "linkedin",
+    "scheduling",
+    "social media scheduler",
+    "analytics",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://postory.io/privacy-policy",
+  "termsOfServiceUrl": "https://postory.io/terms"
+}
