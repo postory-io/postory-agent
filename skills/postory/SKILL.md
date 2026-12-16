@@ -61,7 +61,7 @@ Each tool's own description has its arguments and answers; this skill says which
    `list_generation_options` has the models, post types, languages and prices;
    `max_credits` caps the run; nothing saved costs nothing. Their words may schedule its new posts, never
    publish now. `queued` or `running`: `get_generation` until it ends; `needs_input`: show its `message` and
-   answer with `reply_to`, which also edits its drafts. Uploaded videos are put on posts, not watched. Helpers: `get_platform_rules` (what a post on a network may
+   answer with `reply_to`, which also edits its drafts. An uploaded video is watched when the request needs what it says or shows. Helpers: `get_platform_rules` (what a post on a network may
    hold), `list_networks` (the networks Postory posts to now), `list_examples` (Postory's public examples and the prompts they were made from, to make one like them), `get_voice_profile` (the user's writing profile: who they are and their topics, and their own writing
    instructions, which you follow; its counters and best recent posts are examples; `refresh_voice_profile` rebuilds
    it for 1 credit only when the user asks: price first, then the `confirmation_token` after their yes), `search_mentions` (the exact
@@ -112,9 +112,10 @@ Each tool's own description has its arguments and answers; this skill says which
    A file to keep needs no draft: either tool without `post_id` saves it in the library, and its `asset_id` is what
    `save_element` takes.
    On a draft: `update_media_alt` sets alt text, `remove_media` takes a file off (ids from `get_draft`).
-   The library itself: `save_media_folder` and `delete_media_folder` (its files stay), `update_library_media` (move, order, keep, a file's own alt),
+   The library itself: `save_media_folder` and `delete_media_folder` (its files stay), `update_library_media` (move, order, keep, rename a file, its own alt),
    `update_media_settings` (default folder, a longer auto-delete period). No tool deletes a library file or
    shortens a period: give the user the `media_settings_url` or library link from the answer. An imported post's image: `get_post_media`.
+   What an uploaded video says and shows, for its caption: `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
    A still of a video at a moment: `save_video_frame` (`video_id`, `at_seconds`; free, at once) saves it to the
    library as an image.
 5. **Time.** Times the user says are their local time. Pass `scheduled_at` with its UTC offset
