@@ -74,8 +74,8 @@ Each tool's own description has its arguments and answers; this skill says which
    `attach_media_from_library`. `save_element` creates or changes one (files by `list_media_library` ids; links: `voice`, `locations`,
    `props`, `characters`), `delete_element` removes one, its images stay in the library (only when the user asks). **Sets**
    ("post to my launch set"): `list_sets` gives the accounts and setup the user saved under a name; `create_draft`
-   with `set` starts from one (what you send wins; say its `dropped_accounts` and `skipped`). `save_set` keeps a
-   draft's accounts and setup as a set or renames one, `delete_set` removes one (only when the user asks). **AI instructions**
+   with `set` starts from one (what you send wins; say its `dropped_accounts` and `skipped`). `save_set` makes a
+   set from accounts or a draft, or changes only the fields sent, `delete_set` removes one (only when the user asks). **AI instructions**
    (Settings → AI instructions and each account's page): `get_instructions` shows them, each account's bio,
    writing profile and posting language too; `update_instructions` changes only the fields sent (only when the
    user asks). **Notifications** (Settings → Notifications): `get_me`'s `notifications` shows which Postory emails
@@ -116,6 +116,8 @@ Each tool's own description has its arguments and answers; this skill says which
    `update_media_settings` (default folder, a longer auto-delete period). No tool deletes a library file or
    shortens a period: give the user the `media_settings_url` or library link from the answer. An imported post's image: `get_post_media`.
    What an uploaded video says and shows, for its caption: `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
+   A song or voice trimmed, a part cut out, joined, repeated to a `length` or faded: `edit_audio` (`parts` in order, each
+   a library or draft audio; free, at once) saves a new MP3 to the library.
    A still of a video at a moment: `save_video_frame` (`video_id`, `at_seconds`; free, at once) saves it to the
    library as an image.
 5. **Time.** Times the user says are their local time. Pass `scheduled_at` with its UTC offset
@@ -189,7 +191,8 @@ Charged only for an image made. A new video clip: `generate_video`, the same two
 until it is done.
 Join, trim or cut the user's videos: `edit_video` (parts in order, each a library or draft video, whole or its
 seconds `start`-`end`; free, no confirmation; cut within half a second of the second asked;
-videos of another frame size, sound or codec end `failed`).
+videos of another frame size, sound or codec end `failed`). Its `audio` lays music (`mode` under, `loop` true repeats
+it to the video's end, `fade_out` 2) or a voice-over (over) on it, trimmed or joined first by `edit_audio`.
 A video below 1080p recreated in 1080p: `upscale_video` (paid, the same two calls; the price of every upscaler).
 A long one is split, made in `parts` and joined back: tell the user `split_note` with the price before their yes.
 Something inside a video changed, its motion and sound kept (swap, add, remove, restyle; a photo of who or what
