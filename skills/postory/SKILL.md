@@ -72,7 +72,10 @@ Each tool's own description has its arguments and answers; this skill says which
    about @our-app"): `list_elements` gives the items the user saved in Postory, each an `@slug` with a category, a
    text and up to 4 files. An `@slug` of theirs stands for the item's `text`; its images go on a draft with
    `attach_media_from_library`. `save_element` creates or changes one (files by `list_media_library` ids; links: `voice`, `locations`,
-   `props`, `characters`), `delete_element` removes one, its images stay in the library (only when the user asks). **AI instructions**
+   `props`, `characters`), `delete_element` removes one, its images stay in the library (only when the user asks). **Sets**
+   ("post to my launch set"): `list_sets` gives the accounts and setup the user saved under a name; `create_draft`
+   with `set` starts from one (what you send wins; say its `dropped_accounts` and `skipped`). `save_set` keeps a
+   draft's accounts and setup as a set or renames one, `delete_set` removes one (only when the user asks). **AI instructions**
    (Settings → AI instructions and each account's page): `get_instructions` shows them, each account's bio,
    writing profile and posting language too; `update_instructions` changes only the fields sent (only when the
    user asks). **Notifications** (Settings → Notifications): `get_me`'s `notifications` shows which Postory emails
