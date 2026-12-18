@@ -75,11 +75,13 @@ Each tool's own description has its arguments and answers; this skill says which
    and Telegram alerts the user gets; `update_notification_settings` turns them on or off (only when the user
    asks); linking Telegram is the user's, at its `settings_url`. **Plan and renewals:** `get_me`'s `plan`
    is the monthly plan or free trial (its credits and X posts left, the next card charge; `credits_available` is
-   every credit the account can spend now, bought ones too); `storage` (paid library
+   every credit the account can spend now, bought ones too; `access` other than `full` means no plan: `drafts_only`
+   writes drafts, `read_only`, a new account before its first trial, not even those; say so before trying, with its
+   `buy_url` when given, and offer the free trial only while `trial_available`); `storage` (paid library
    space) and `channels` (channels past the plan's) renew every 30 days for credits; `set_renewal` cancels one
    (what was paid stays until `paid_until`, nothing refunded) or resumes it, only when the user asks; after the
    period ends the user buys it again in Postory (`manage_url`). `subscription_required`: the account has no plan or
-   trial, so it only reads and writes drafts; the user starts one in Postory. `trial_limit` on any call: the free trial
+   trial (`plan.access`); the user starts one in Postory. `trial_limit` on any call: the free trial
    does not include more of this; the user starts the plan in Postory. `plan_limit`: the plan does not include this feature
    or has no more of it; `upgrade_to` names the plan that does. **Help:** asked to report a Postory bug,
    request a feature or write to Postory support (a payment, credits or account problem), `send_feedback` sends it
