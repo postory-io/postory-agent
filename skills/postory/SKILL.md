@@ -81,7 +81,8 @@ Each tool's own description has its arguments and answers; this skill says which
    user asks). **Notifications** (Settings → Notifications): `get_me`'s `notifications` shows which Postory emails
    and Telegram alerts the user gets; `update_notification_settings` turns them on or off (only when the user
    asks); linking Telegram is the user's, at its `settings_url`. **Plan and renewals:** `get_me`'s `plan`
-   is the monthly plan or free trial (credits and X posts left in it, the next card charge); `storage` (paid library
+   is the monthly plan or free trial (its credits and X posts left, the next card charge; `credits_available` is
+   every credit the account can spend now, bought ones too); `storage` (paid library
    space) and `channels` (channels past the plan's) renew every 30 days for credits; `set_renewal` cancels one
    (what was paid stays until `paid_until`, nothing refunded) or resumes it, only when the user asks; after the
    period ends the user buys it again in Postory (`manage_url`). `subscription_required`: the account has no plan or
