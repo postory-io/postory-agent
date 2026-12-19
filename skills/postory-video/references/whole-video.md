@@ -2,7 +2,7 @@
 
 A video longer than one take (HappyWan up to 45 s, Seedance 2.5 up to 30 s, Seedance 2.5 Draft up to 30 s, Grok Imagine Lite up to 15 s), or one of several full scenes (a short film, a long ad, a music video): one scene at a time, joined. An ad, a reel or a montage that fits one take is one generation with cuts inside: no joining.
 1. The story as beats, in their words, one thing per beat: that list is the contract.
-2. Scenes: group the beats by place and time; a scene is one generation, or parts, each its own generation with the same Elements and lines (MEDIA D-013; carried on with `generate_video` with continue_video only with no hero); each part as long as they ask, about 15 s when they name none.
+2. Scenes: group the beats by place and time; a scene is one generation, or parts, each its own generation with the same Elements and lines (carried on with `generate_video` with continue_video only with no hero); each part as long as they ask, about 15 s when they name none.
 3. The bible: every person with their Element and outfit (with states), every prop, every place with its picture, and the look. Write every prompt from it word for word.
 4. Pictures: sheets, places and props, saved as Elements and locked.
 5. The plan with the odds for each scene, the repairs, their notes.

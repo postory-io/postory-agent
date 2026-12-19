@@ -1,8 +1,8 @@
 # UGC videos: a person talking to the camera
 
-A UGC video (founder 12-10): one ordinary person talking to the camera as if they filmed it themselves — an ad, a review, a how-to, an unboxing. 9:16, real phone footage, never an ad look.
+A UGC video: one ordinary person talking to the camera as if they filmed it themselves — an ad, a review, a how-to, an unboxing. 9:16, real phone footage, never an ad look.
 
-The model: HappyWan unless they name another (founder 12-13): it takes the hero however drawn or from a real person's photo, the place, the product and the voice together. Draft at 480p, upscale the take they keep; a clip takes 5-15 minutes, say so.
+The model: HappyWan unless they name another: it takes the hero however drawn or from a real person's photo, the place, the product and the voice together. Draft at 480p, upscale the take they keep; a clip takes 5-15 minutes, say so.
 
 Who holds the camera — decide it, write it in the hero line and in every part's camera line, the same word for word. By default not a selfie (a phone on a stand or a friend filming); a selfie where the story fits one or they ask for it:
 - Selfie: she holds the phone in her right hand at arm's length; that hand and the phone never show, the frame moves a little with her arm. She has one free hand, the left: write what it does in every part.

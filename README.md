@@ -14,7 +14,7 @@ Your agent writes posts itself, free to save; ask for Postory's AI to write one 
 Open your coding agent and paste this:
 
 ```text
-Install the Postory plugin for this agent from https://github.com/vadympetryshyn/postory-agent — follow the install steps for your agent in its README, then tell me how to sign in to Postory.
+Install the Postory plugin for this agent from https://github.com/postory-io/postory-agent — follow the install steps for your agent in its README, then tell me how to sign in to Postory.
 ```
 
 The agent picks the right commands for itself. When it is done, sign in to Postory in the browser once (the agent tells you
@@ -67,7 +67,7 @@ images and video. Step-by-step guides: <https://postory.io/features/mcp>.
 ### Claude Code
 
 ```sh
-/plugin marketplace add vadympetryshyn/postory-agent
+/plugin marketplace add postory-io/postory-agent
 /plugin install postory@postory-agent
 ```
 
@@ -76,7 +76,7 @@ Then sign in once ([above](#sign-in-once)).
 ### Codex
 
 ```sh
-codex plugin marketplace add vadympetryshyn/postory-agent
+codex plugin marketplace add postory-io/postory-agent
 codex plugin add postory@postory-agent
 ```
 
@@ -88,7 +88,7 @@ Then sign in once ([above](#sign-in-once)): `codex mcp login postory`, then a ne
 Clone the plugin into Cursor's local plugins folder, then restart Cursor (or run **Developer: Reload Window**):
 
 ```sh
-git clone https://github.com/vadympetryshyn/postory-agent ~/.cursor/plugins/local/postory
+git clone https://github.com/postory-io/postory-agent ~/.cursor/plugins/local/postory
 ```
 
 Only the connection:
@@ -102,19 +102,19 @@ or in `~/.cursor/mcp.json`:
 ### Gemini CLI
 
 ```sh
-gemini extensions install https://github.com/vadympetryshyn/postory-agent
+gemini extensions install https://github.com/postory-io/postory-agent
 ```
 
 Gemini CLI opens the browser to sign in on first use; `/mcp auth postory` signs in again.
 
 ### Grok Build
 
-Add `vadympetryshyn/postory-agent` as a plugin marketplace source in Grok Build, then install `postory`.
+Add `postory-io/postory-agent` as a plugin marketplace source in Grok Build, then install `postory`.
 
 ### Any other agent that reads skills
 
 ```sh
-npx skills add vadympetryshyn/postory-agent
+npx skills add postory-io/postory-agent
 ```
 
 The skill needs the Postory connection: add `https://postory.io/mcp` to your agent as a remote (Streamable HTTP) MCP
@@ -142,7 +142,7 @@ marketplace and updates the plugin in the background after startup:
 {
   "extraKnownMarketplaces": {
     "postory-agent": {
-      "source": { "source": "github", "repo": "vadympetryshyn/postory-agent" },
+      "source": { "source": "github", "repo": "postory-io/postory-agent" },
       "autoUpdate": true
     }
   },
@@ -155,6 +155,16 @@ marketplace and updates the plugin in the background after startup:
 The HTTP API (`https://postory.io/docs/api`, a `pst_` key from Postory Settings → API keys) reaches the same operations
 with the same permissions, limits and credit prices. A key is its own consent: with its publish permission on, it
 publishes and replies without asking, over the API and over MCP.
+
+## Your own Postory server
+
+Running the open edition yourself ([postory-io/postory](https://github.com/postory-io/postory))? Use your server's
+address instead of `https://postory.io` everywhere above: `<your address>/mcp` for the connection, and the API keys
+your server makes.
+
+## Licence
+
+MIT ([LICENSE](LICENSE)).
 
 ## For maintainers
 

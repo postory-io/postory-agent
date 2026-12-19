@@ -1,14 +1,14 @@
 {
   "name": "postory",
   "displayName": "Postory",
-  "version": "0.2.188",
+  "version": "0.2.191",
   "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon and Telegram, answer replies and read your stats through Postory's MCP server.",
   "author": {
     "name": "Postory"
   },
   "homepage": "https://postory.io/features/mcp",
-  "repository": "https://github.com/vadympetryshyn/postory-agent",
-  "license": "UNLICENSED",
+  "repository": "https://github.com/postory-io/postory-agent",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
     "postory",
