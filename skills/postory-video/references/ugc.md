@@ -8,7 +8,7 @@ Who holds the camera — decide it, write it in the hero line and in every part'
 - Selfie: she holds the phone in her right hand at arm's length; that hand and the phone never show, the frame moves a little with her arm. She has one free hand, the left: write what it does in every part.
 - Phone on a stand: write what the camera sees, not the phone — "a still frame at her eye level, about a metre away": a phone, stand or tripod named in the prompt is drawn into the shot. Both hands free, and each part still says what each hand does.
 - A friend films: handheld from about a metre away, both her hands free, the friend never seen or heard.
-In every part, each hand: "Her right hand holds the phone; her left hand rests on the MacBook's trackpad." A hand with nothing written does something the model invents.
+In every part, each hand: "Her right hand holds the phone; her left hand rests on the MacBook's trackpad." A hand with nothing written does something the model invents. Facing the camera, her right hand is on the left side of the frame: a mug on the right side is taken with her left hand, or she reaches across herself. The spoken words stand in the script once: quoted again in a stage direction ("on 'that's it' she looks up") they can be said twice, so write when by the second or by "as she finishes".
 
 The script:
 - The hook in the first 2-3 s: a line that stops the scroll (a problem, a surprise, a result), said already looking at the lens.
