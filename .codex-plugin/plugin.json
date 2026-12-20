@@ -1,7 +1,7 @@
 {
   "name": "postory",
-  "version": "0.2.192",
-  "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon and Telegram, answer replies and read your stats through Postory's MCP server.",
+  "version": "0.2.193",
+  "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord, answer replies and read your stats through Postory's MCP server.",
   "author": {
     "name": "Postory",
     "url": "https://postory.io"
@@ -27,7 +27,7 @@
   "interface": {
     "displayName": "Postory",
     "shortDescription": "Your AI social media studio",
-    "longDescription": "Your AI social media studio: create posts, images and short videos with AI, schedule and publish them on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon and Telegram, see your calendar and media library, answer replies and read your post stats in Postory.",
+    "longDescription": "Your AI social media studio: create posts, images and short videos with AI, schedule and publish them on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord, see your calendar and media library, answer replies and read your post stats in Postory.",
     "developerName": "Postory",
     "category": "Productivity",
     "capabilities": [
