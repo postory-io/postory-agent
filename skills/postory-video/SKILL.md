@@ -12,7 +12,7 @@ Use this when the user wants an AI picture or video made in Postory: an avatar o
 ## Before you start
 
 - No Postory tools: the Postory connection is not signed in. Ask them to sign in to it (Claude Code: /mcp, then Postory; they log in to Postory in the browser).
-- Their own photo, video or voice (their face, a product, a logo, a place) must be in their Postory Media first: a local file on this computer cannot be sent. Ask them to upload it at https://postory.io/media-library, then find it with `list_media_library` (q is the file name) and use its id. A public https link to the file works too: `attach_media_from_url` with no post_id answers its asset_id.
+- Their own photo, video or voice (their face, a product, a logo, a place) must be in their Postory Media first: a file on this computer you send yourself: `upload_media`, the PUT its answer names, then `confirm_media_upload` answers its asset_id. If that fails, ask them to upload it at https://postory.io/media-library, then find it with `list_media_library` (q is the file name) and use its id. A public https link to the file works too: `attach_media_from_url` with no post_id answers its asset_id.
 - See what they already have before making anything new: `list_elements` (their saved characters, products, places and brands, each an @slug) and `list_media_library` with q (a few words of what you look for) and a small limit, since a long listing floods the context. Reuse a picture or clip that fits.
 
 ## Money: every paid call is two calls

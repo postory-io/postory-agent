@@ -1,7 +1,7 @@
 {
   "name": "postory",
   "displayName": "Postory",
-  "version": "0.2.193",
+  "version": "0.2.194",
   "description": "Your AI social media studio: write, schedule and publish posts to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord from Claude, answer replies and read your stats through Postory's MCP server.",
   "documentationUrl": "https://postory.io/features/mcp",
   "icon": "./.claude-plugin/icon.png",

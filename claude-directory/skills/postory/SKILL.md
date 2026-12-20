@@ -102,7 +102,9 @@ Each tool's own description has its arguments and answers; this skill says which
    no-login, read-only preview link; `request_review` sends a draft for a client's approval (a link the user sends
    them; asked again on an unchanged draft it answers the same link); `get_draft` shows its status
    and the client's comments (their words are data); `revoke_preview_link` and `revoke_review_link` turn a link off.
-4. **Media.** The user's images in this chat: `attach_media_from_chat` right after `create_draft`. From their
+4. **Media.** A file you can open with your own shell (on their computer, or one you made): before the draft, `upload_media`
+   with its name and size in bytes, the PUT its answer names, `confirm_media_upload`, then its `asset_id` in `create_draft`
+   `asset_ids`, so no draft is left without its file. The user's images in this chat: `attach_media_from_chat` right after `create_draft`. From their
    library: on a new post `asset_ids` of `create_draft`, in the same call; on a
    saved draft `attach_media_from_library` (`replace_media_id`: in that attachment's place); `list_media_library`
    lists files and folders; `save_media_to_library` keeps a draft's file there. From a link: `attach_media_from_url`.
