@@ -89,7 +89,9 @@ Each tool's own description has its arguments and answers; this skill says which
    request a feature or write to Postory support (a payment, credits or account problem), `send_feedback` sends it
    to the Postory team (`kind` bug, feature, support or feedback; text only; only when the user asks); say it was
    sent, that support replies by email, and that an approved feature request can be live in 1-7 days.
-3. **Edit and remove.** `list_drafts` finds saved posts, `get_draft` reads one whole, `update_draft` changes it (send
+3. **Edit and remove.** `list_drafts` finds saved posts, `get_draft` reads one whole (by id, or by a
+   Postory link to it the user pasted), `get_draft_media` shows you its photos and frames of its videos, to write about
+   what is in them; always give the user the draft's `url`. `update_draft` changes it (send
    back every part to keep, with its `id`; `labels` tags it by name); `list_labels`, `save_label` (a new label with
    its colour, or a rename or recolour) and `delete_label` (it leaves its posts, the posts stay) manage the user's
    labels, the app's tags; `duplicate_draft` copies any post, its media, alt text and labels too,

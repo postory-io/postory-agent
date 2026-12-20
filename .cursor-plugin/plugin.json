@@ -1,7 +1,7 @@
 {
   "name": "postory",
   "displayName": "Postory",
-  "version": "0.2.197",
+  "version": "0.2.199",
   "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord, answer replies and read your stats through Postory's MCP server.",
   "author": {
     "name": "Postory"
