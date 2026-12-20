@@ -35,7 +35,7 @@ Change inside a video (the same clip, its motion and sound kept; one change per 
 - FLUX Video Edit (flux): Change what your words say: add, remove or swap a thing, restyle the scene. Cheap. Clips 1-15 s, words only.
 - Kling 4 Flash Edit (kling): Swap a person or a thing for the one in your photo, same motion. Takes photos. Clips 3-20 s, up to 4 photos.
 
-Image models (default Seedream 5.5; each takes up to 3 photos):
+Image models (default Nano Banana 3; each takes up to 3 photos):
 - Nano Banana 3 (`google/gemini-nano-banana-3`): 1K/2K/4K
 - GPT Image 2.6 (`openai/gpt-image-2.6-flare`): 1K
 - Grok Imagine Image 2.0 (`x-ai/grok-imagine-image-2.0`): 1K/2K

@@ -51,7 +51,8 @@ Each tool's own description has its arguments and answers; this skill says which
    only when the user asks that Postory write ("have Postory write it", with their skill) or in an automation with no model of its own; a text already written, theirs or yours, is
    `create_draft`, with no AI charge. Pass their words as said in `request`; a field wins over the words.
    A document to write from (PDF, DOCX, TXT, MD): its https link in `documents`, or its text in `sources`.
-   `list_generation_options` has the models, post types, languages and prices;
+   `list_generation_options` has the models, post types, languages and prices. A text model the user names stays their default until they name another; one you pick, or they want once, goes with `model_once`.
+   "Switch my text model to …" with nothing to make: `set_default_models`;
    `max_credits` caps the run; nothing saved costs nothing. Their words may schedule its new posts, never
    publish now. `queued` or `running`: `get_generation` until it ends; `needs_input`: show its `message` and
    answer with `reply_to`, which also edits its drafts. An uploaded video is watched when the request needs what it says or shows. Helpers: `get_platform_rules` (what a post on a network may
