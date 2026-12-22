@@ -1,6 +1,6 @@
 ---
 name: postory
-description: Draft, schedule and publish posts on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord through Postory — the user's Postory calendar, scheduled posts, drafts, media library, AI images and videos, posts written by Postory's AI when asked, one post for several accounts, publish-now with the user's yes, answering replies, and post stats. Use when the user asks to write, plan, schedule or publish their social media posts, asks for their post stats, asks what is on their calendar or scheduled, or names Postory.
+description: Draft, schedule and publish posts on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord through Postory — the user's Postory calendar, scheduled posts, drafts, media library, AI images and videos, posts written by Postory's AI when asked, one post for several accounts, publish-now with the user's yes, answering replies, and post stats. Use when the user asks to write, plan, schedule or publish their social media posts, asks for their post stats, asks what is on their calendar or scheduled, or names Postory.
 license: Proprietary
 metadata:
   homepage: https://postory.io/features/mcp
@@ -9,8 +9,8 @@ metadata:
 
 # Postory
 
-Postory holds the user's X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord accounts, drafts, calendar and media library, and post stats
-for X, Threads, Bluesky, Instagram, Facebook and Pinterest (replies only on X, Threads, Bluesky, Instagram and Facebook; an account on another network has no
+Postory holds the user's X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord accounts, drafts, calendar and media library, and post stats
+for X, Threads, Bluesky, Instagram, Facebook, TikTok and Pinterest (replies only on X, Threads, Bluesky, Instagram and Facebook; an account on another network has no
 stats, data refresh or replies: `list_accounts` says).
 
 **Connect.** The MCP server `https://postory.io/mcp` (this plugin adds it). On first use the user signs in to Postory
@@ -52,7 +52,11 @@ Each tool's own description has its arguments and answers; this skill says which
    takes one of the account's own choices (a board): `get_platform_rules` with its `connection_id` lists them in
    `account_choices`; `create_account_choice` makes a new one, public on the user's account, only when they ask. A
    field the creator picks on Postory's review screen is no setting (`creator_preview`; `get_platform_rules` names them
-   in `creator_choices`): scheduling answers that screen's `preview_url` for the user to open.
+   in `creator_choices`): scheduling, re-timing or publishing a TikTok post answers `tiktok_consent_required` with that
+   screen's `preview_url`. It is a step, not a fault: give the user the link, they choose who sees the post, comments,
+   duet, branded content and the AI-generated label there and confirm, and that schedules or publishes it. Do not
+   retry, and say it goes out only after they confirm. A TikTok post is one video (up to 10 minutes), or 1-35 JPEG,
+   PNG or WebP photos.
    Too long for one post: a thread of `parts`, never a cut. Drafts reach no one, so save them
    without asking; the user edits them in Postory too. **Written by Postory's AI** (paid): `generate_post`,
    only when the user asks that Postory write ("have Postory write it", with their skill or a Postory AI

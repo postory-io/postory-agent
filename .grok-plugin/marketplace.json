@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "postory",
-      "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, YouTube, Pinterest, Mastodon, Telegram and Discord through Postory.",
+      "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord through Postory.",
       "category": "productivity",
       "source": {
         "type": "local",

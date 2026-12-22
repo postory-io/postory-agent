@@ -1,9 +1,10 @@
 # Postory for Claude
 
 Your AI social media studio, run from Claude. Postory keeps your X, Threads, Bluesky, LinkedIn, Instagram, Facebook,
-YouTube, Pinterest, Mastodon and Telegram accounts, drafts, calendar and media library; Claude plans, writes,
-schedules and publishes for you, answers the replies and reads your stats. Before publishing now or sending replies it
-shows you the text and asks; scheduled posts go out later with no further question, and you can cancel them.
+TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord accounts, drafts, calendar and media library; Claude plans,
+writes, schedules and publishes for you, answers the replies and reads your stats. Before publishing now or sending
+replies it shows you the text and asks; scheduled posts go out later with no further question, and you can cancel them.
+A TikTok post is the exception: you confirm each one on Postory's preview page, from the link Claude gives you.
 
 ## Set up
 
