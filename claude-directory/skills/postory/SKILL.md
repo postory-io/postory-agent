@@ -125,6 +125,9 @@ Each tool's own description has its arguments and answers; this skill says which
    What an uploaded video says and shows, for its caption: `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
    A song or voice trimmed, a part cut out, joined, repeated to a `length` or faded: `edit_audio` (`parts` in order, each
    a library or draft audio; free, at once) saves a new MP3 to the library.
+   A screenshot or picture on a branded background (margins, round corners, a shadow): `put_image_on_background`, never
+   redrawn by an AI model (free, at once; `background`: one of their brand Elements, a library image or a ready-made `preset:`;
+   "smaller margins", "take it off": the same tool on the result; `replace` for one already on a draft).
    A still of a video at a moment: `save_video_frame` (`video_id`, `at_seconds`; free, at once) saves it to the
    library as an image.
 5. **Time.** Times the user says are their local time. Pass `scheduled_at` with its UTC offset
