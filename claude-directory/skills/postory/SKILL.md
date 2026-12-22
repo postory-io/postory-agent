@@ -31,7 +31,8 @@ Each tool's own description has its arguments and answers; this skill says which
 
 1. **Accounts first.** `list_accounts`: ids, `label`s, per-account limits and the default. With 2+ accounts, no
    default and none named, ask which, one option per `label`; offer `set_default_account`. No tool disconnects an
-   account: the user does, at its `manage_url`.
+   account: the user does, at its `manage_url`. A `note` on a new account's `get_connect_link` answer says no channel is
+   free: tell them that before the link.
 2. **Write.** One post = one `create_draft`, every account it goes to in `connection_ids` (one draft for all of
    them); `versions` only for an account whose text differs. Several posts: ONE `create_draft` with `posts` (up to
    10, each its own `parts`, and `scheduled_at`, accounts, labels or first comment where they differ), never one
