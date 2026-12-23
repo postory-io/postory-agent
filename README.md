@@ -31,6 +31,7 @@ That is normal: sign in to Postory once in the browser and pick what your agent 
 - **Codex:** run `codex mcp login postory` in a terminal (it opens the browser), then start a new Codex session.
 - **Cursor:** Settings → MCP → postory → sign in.
 - **Gemini CLI:** `/mcp auth postory`.
+- **Kiro:** it opens the browser to sign in when it first connects.
 - **Any other agent:** sign in to the `postory` MCP server your agent lists as needing authentication.
 
 If you ask a Postory question before signing in, your agent tells you the same step.
@@ -44,6 +45,7 @@ If you ask a Postory question before signing in, your agent tells you the same s
 | Cursor | the plugin: Postory connection, skill and commands |
 | Gemini CLI | the extension: Postory connection, skill and context |
 | Grok Build | the plugin: Postory connection, skill and commands |
+| Kiro | the Postory connection |
 | Any agent that reads skills | the skill, plus the Postory connection you add |
 
 **ChatGPT, Claude.ai and other chat apps do not use this plugin.** Claude.ai and Claude Desktop add Postory as a custom
@@ -111,6 +113,16 @@ Gemini CLI opens the browser to sign in on first use; `/mcp auth postory` signs 
 
 Add `postory-io/postory-agent` as a plugin marketplace source in Grok Build, then install `postory`.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=postory&config=%7B%22url%22%3A%22https%3A%2F%2Fpostory.io%2Fmcp%22%7D)
+
+Or in `~/.kiro/settings/mcp.json`:
+
+```json
+{ "mcpServers": { "postory": { "url": "https://postory.io/mcp" } } }
+```
+
 ### Any other agent that reads skills
 
 ```sh
@@ -161,6 +173,11 @@ publishes and replies without asking, over the API and over MCP.
 Running the open edition yourself ([postory-io/postory](https://github.com/postory-io/postory))? Use your server's
 address instead of `https://postory.io` everywhere above: `<your address>/mcp` for the connection, and the API keys
 your server makes.
+
+## Privacy and support
+
+- Privacy policy: <https://postory.io/privacy-policy>
+- Help: support@postory.io or <https://postory.io/contact>
 
 ## Licence
 
