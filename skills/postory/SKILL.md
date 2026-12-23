@@ -157,7 +157,7 @@ Each tool's own description has its arguments and answers; this skill says which
    draft `post_id`), `update_feed` (`is_active` false stops it), `check_feed` (read now), `delete_feed` (its drafts
    stay) — only when the user asks.
 7. **Calendar.** "My calendar" / "what's scheduled" is Postory's: `list_scheduled` (`since`/`until`; `include` adds
-   the dated drafts and what went out) merges every account when none is named and there is no default; so do
+   the drafts of those days, `drafts_outside_range` when others wait, and what went out) merges every account when none is named and there is no default; so do
    `list_drafts` (the draft made last comes first), `list_published` (what went out), `list_posts`, `list_replies`,
    `list_received_replies`, `get_replies_to_answer` and the three searches (each row naming its account, one cursor;
    the archive reads take every account with an archive).
