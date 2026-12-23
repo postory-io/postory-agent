@@ -32,6 +32,8 @@ That is normal: sign in to Postory once in the browser and pick what your agent 
 - **Cursor:** Settings → MCP → postory → sign in.
 - **Gemini CLI:** `/mcp auth postory`.
 - **Kiro:** it opens the browser to sign in when it first connects.
+- **Cline:** run `cline mcp` → Authorize OAuth → postory in a terminal; in the editor, MCP Servers →
+  postory → Authenticate.
 - **Any other agent:** sign in to the `postory` MCP server your agent lists as needing authentication.
 
 If you ask a Postory question before signing in, your agent tells you the same step.
@@ -46,6 +48,7 @@ If you ask a Postory question before signing in, your agent tells you the same s
 | Gemini CLI | the extension: Postory connection, skill and context |
 | Grok Build | the plugin: Postory connection, skill and commands |
 | Kiro | the Postory connection |
+| Cline | the Postory connection |
 | Any agent that reads skills | the skill, plus the Postory connection you add |
 
 **ChatGPT, Claude.ai and other chat apps do not use this plugin.** Claude.ai and Claude Desktop add Postory as a custom
@@ -122,6 +125,21 @@ Or in `~/.kiro/settings/mcp.json`:
 ```json
 { "mcpServers": { "postory": { "url": "https://postory.io/mcp" } } }
 ```
+
+### Cline
+
+```sh
+cline mcp add postory https://postory.io/mcp --transport http --yes
+```
+
+Or in Cline's MCP settings (`~/.cline/data/settings/cline_mcp_settings.json` for the CLI; in the editor, MCP Servers →
+Configure):
+
+```json
+{ "mcpServers": { "postory": { "type": "streamableHttp", "url": "https://postory.io/mcp" } } }
+```
+
+Keep `"type": "streamableHttp"`: without it Cline uses the old SSE transport. Then sign in once ([above](#sign-in-once)).
 
 ### Any other agent that reads skills
 
