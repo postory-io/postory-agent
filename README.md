@@ -52,7 +52,12 @@ If you ask a Postory question before signing in, your agent tells you the same s
 | Cline | the Postory connection |
 | Any agent that reads skills | the skill, plus the Postory connection you add |
 
-**ChatGPT, Claude.ai and other chat apps do not use this plugin.** Claude.ai and Claude Desktop add Postory as a custom
+**ChatGPT.** [Open Postory in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1d52001c9481918c121566c4d5c679).
+Choose **Connect**, then **Connect Postory**, sign in and approve access. Select **@Postory** in a new chat.
+OpenAI updates the app's tools automatically after checks. If the app is unavailable, you can still add
+`https://postory.io/mcp` as a custom server on eligible plans and refresh its tools manually.
+
+**Other chat apps.** Claude.ai and Claude Desktop add Postory as a custom
 connector with the same URL as every other chat app, `https://postory.io/mcp` (every tool, AI images and video included);
 Postory's listing in Claude's connector directory, <https://claude.ai/directory/connectors/postory>, has everything except AI
 images and video. Step-by-step guides: <https://postory.io/features/mcp>.
