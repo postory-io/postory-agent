@@ -4,8 +4,9 @@
 [Postory](https://postory.io) to Claude Code, Codex, Cursor, Gemini CLI, Grok Build and any other agent that reads
 skills. Ask in plain words ("write three posts about our launch and schedule them next week") and your agent does it in
 your Postory account on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord: drafts, scheduling, AI images and short videos, your calendar, replies and post
-stats. Before publishing now or sending replies, your agent shows you the text and asks in the chat (turn on “Manually
-approve publishing in Postory” to approve on a Postory page instead). Scheduling does not ask: scheduled posts, repeats,
+stats. Your ask is enough: publishing now, replies and scheduling need no second yes, so your agent can post from a scheduled
+task too (ask to see a post first when you want to, or turn on “Manually approve publishing in Postory” to approve each
+one on a Postory page). Scheduled posts, repeats,
 Auto-plug follow-ups and auto-publishing RSS feeds go out later with no further yes; you can cancel or switch them off.
 Your agent writes posts itself, free to save; ask for Postory's AI to write one and it spends credits.
 
