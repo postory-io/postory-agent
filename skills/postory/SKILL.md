@@ -112,7 +112,8 @@ Each tool's own description has its arguments and answers; this skill says which
    out); several: `bulk_drafts`. No tool deletes for good: asked to delete one that never went out permanently, tell
    the user only they can, by hand in the Postory Archive, and give the archive_url from its answer. A scheduled post: `cancel_scheduled`
    first. A post that went out: `edit_published_post` replaces part 1's text of its live post on the network (public at
-   once; only when the user asks; `delivery_id` is a `list_published` item's `id`); no tool deletes it from its
+   once; only when the user asks; `delivery_id` is a `list_published` item's `id`), and
+   `comment_on_published_post` adds the user's own comment under it (a link, say), at once or up to two hours later; no tool deletes it from its
    network: only the user can, in Postory (`post_url`). **Links to share:** `create_preview_link` makes a post's
    no-login, read-only preview link; `request_review` sends a draft for a client's approval (a link the user sends
    them; asked again on an unchanged draft it answers the same link); `get_draft` shows its status
