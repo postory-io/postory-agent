@@ -22,8 +22,7 @@ goes further only for what you ask or set up:
 - posts and replies go to the social networks you connected, and your posts, replies and stats are read from them;
 - a file added from your computer is uploaded to Postory's file storage by a one-time link;
 - a preview or approval link shows a draft to whoever has it;
-- a webhook sends its events to your address, and an RSS feed is read from its address;
-- text that Postory writes or formats, and a video it reads, are processed by AI model providers.
+- a webhook sends its events to your address.
 
 Details: <https://postory.io/privacy-policy>.
 
@@ -41,5 +40,5 @@ Details: <https://postory.io/privacy-policy>.
 - Guide: <https://postory.io/features/mcp>. Support: support@postory.io.
 - Privacy: <https://postory.io/privacy-policy>. Terms: <https://postory.io/terms>.
 
-Posting comes with your plan (some posts on X also use credits). AI writing by Postory and data refreshes use Postory
-credits; saving a draft is free.
+Posting comes with your plan. Nothing Claude does here spends money or credits or changes your plan: an X post that
+would cost credits (a link in its first post, or past your plan's X posts) is sent from Postory instead.
