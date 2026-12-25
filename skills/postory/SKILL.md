@@ -51,12 +51,11 @@ Each tool's own description has its arguments and answers; this skill says which
    `validation.issues` name a required setting still unset (`setting_required`). A field marked `x-postory-options`
    takes one of the account's own choices (a board): `get_platform_rules` with its `connection_id` lists them in
    `account_choices`; `create_account_choice` makes a new one, public on the user's account, only when they ask. A
-   field the creator picks on Postory's review screen is no setting (`creator_preview`; `get_platform_rules` names them
-   in `creator_choices`): scheduling, re-timing or publishing a TikTok post answers `tiktok_consent_required` with that
-   screen's `preview_url`. It is a step, not a fault: give the user the link, they choose who sees the post, comments,
-   duet, branded content and the AI-generated label there and confirm, and that schedules or publishes it. Do not
-   retry, and say it goes out only after they confirm. A TikTok post is one video (up to 10 minutes), or 1-35 JPEG,
-   PNG or WebP photos.
+   TikTok post's settings (`privacy_level`, who can see it, plus comments, duet, stitch, branded content, the AI label)
+   left unset take the account's last choice. With none yet `privacy_level` is `setting_required`, and TikTok wants the
+   creator's own pick: ask the user who can see the post, offering the `account_choices`, never choose it yourself.
+   `post_mode` `MEDIA_UPLOAD` sends it to their TikTok inbox to finish there. A TikTok post is one video (up to 10 minutes), or
+   1-35 JPEG, PNG or WebP photos.
    Too long for one post: a thread of `parts`, never a cut. Drafts reach no one, so save them
    without asking; the user edits them in Postory too. **Written by Postory's AI** (paid): `generate_post`,
    only when the user asks that Postory write ("have Postory write it", with their skill or a Postory AI
@@ -136,8 +135,8 @@ Each tool's own description has its arguments and answers; this skill says which
    A screenshot or picture on a branded background (margins, round corners, a shadow): `put_image_on_background`, never
    redrawn by an AI model (free, at once; `background`: one of their brand Elements, a library image or a ready-made `preset:`;
    "smaller margins", "take it off": the same tool on the result; `replace` for one already on a draft).
-   A still of a video at a moment: `save_video_frame` (`video_id`, `at_seconds`; free, at once) saves it to the
-   library as an image.
+   A still of a video at a moment: `save_video_frame` (`video_id`, `at_seconds`; free, at once): a temporary image for the
+   next generation; `keep` true saves it to the library, only when they want the file or it goes on a post.
 5. **Time.** Times the user says are their local time. Pass `scheduled_at` with its UTC offset
    (`2026-11-23T10:00:00+01:00`); the user's Postory time zone is `timezone` in `list_accounts` and `get_me`, and
    answers carry `scheduled_at_local` beside each UTC time. Give times back to the user in that zone.
@@ -190,7 +189,7 @@ Each tool's own description has its arguments and answers; this skill says which
     `create_webhook` (its `whsec_` secret shows once), then `test_webhook`; `list_webhooks`, `get_webhook`,
     `list_webhook_deliveries`, `update_webhook`, `rotate_webhook_secret`, `delete_webhook`.
 12. **Tool connectors** (outside services the user connects to Postory's own chat, which reads them for posts:
-    Notion, Canva, Airtable, Miro, Trello, beehiiv, Descript, Zapier, any HTTPS MCP server; Settings → Connectors).
+    Social Scraper, Notion, Canva, Airtable, Miro, Trello, beehiiv, Descript, Zapier, any HTTPS MCP server; Settings → Connectors).
     You only manage them; their tools are not callable here (an AI app connects to those services itself).
     `list_tool_connectors` (connections, their tools' `policy`, the `catalog`); `get_tool_connector_link` gives the
     link where the user connects one, signing in to that service in the browser; `update_tool_connector` turns one
