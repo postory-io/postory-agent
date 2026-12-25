@@ -1,6 +1,6 @@
 {
   "name": "postory",
-  "version": "0.2.219",
+  "version": "0.2.221",
   "description": "A social media scheduler you run with AI that creates the content too: posts, images and short videos. Schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord, answer replies and read your stats through Postory's MCP server. Bundles the postory skill.",
   "mcpServers": {
     "postory": {
