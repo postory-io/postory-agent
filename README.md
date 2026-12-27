@@ -6,7 +6,7 @@ skills. Ask in plain words ("write three posts about our launch and schedule the
 your Postory account on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord: drafts, scheduling, AI images and short videos, your calendar, replies and post
 stats. Your ask is enough: publishing now, replies and scheduling need no second yes, so your agent can post from a scheduled
 task too (ask to see a post first when you want to, or turn on “Manually approve publishing in Postory” to approve each
-one on a Postory page). Scheduled posts, repeats,
+publish-now and reply on a Postory page). Scheduled posts, repeats,
 Auto-plug follow-ups and auto-publishing RSS feeds go out later with no further yes; you can cancel or switch them off.
 Your agent writes posts itself, free to save; ask for Postory's AI to write one and it spends credits.
 
@@ -66,8 +66,8 @@ images and video. Step-by-step guides: <https://postory.io/features/mcp>.
 
 - **The Postory connection:** the hosted server `https://postory.io/mcp` (you sign in to Postory in the browser; no key,
   nothing to run locally). It gives your agent the Postory tools.
-- **The `postory` skill:** tells your agent which tool to use when, and the rules (such as asking you
-  before it publishes now or sends replies).
+- **The `postory` skill:** tells your agent which tool to use when, and the rules (such as never
+  publishing or sending what you did not ask it to).
 - **The `postory-video` skill:** plans and writes AI videos and pictures like a director (scripts, a shot list,
   prompts each model reads well, Elements for faces and products, a cheap draft, then 1080p) and makes them with the
   Postory tools. It is the Postory Agent's own Video Director, kept in step with Postory's models.
