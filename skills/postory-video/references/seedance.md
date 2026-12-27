@@ -8,7 +8,7 @@
   Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first.
 
 What was seen or read, with the day it was checked (a model changes: what a take shows now wins):
-- Refuses any photo of a real person: an upload, any edit of one, a still cut from a clip with a person in it. A person Seedream drew from words alone passes, saved as an Element; any edit of that drawing does not. (checked 2026-12-12)
+- Refuses any photo of a real person: an upload, any edit of one, a still cut from a clip with a person in it, and any reference video with a real person in it (2026-12-27). A person Seedream drew from words alone passes, saved as an Element; any edit of that drawing does not. (checked 2026-12-12)
 - A photorealistic person with no reference can be refused as possibly copyrighted: give a drawn reference Element. (checked 2026-12-05)
 - Beside a start or end frame it drops every reference photo, video and audio unsaid: one clip takes a frame or references, never both. (checked 2026-12-09)
 - Its maker's advice: concise, nothing said twice; looks shown by reference photos rather than long words; exact seconds are followed only loosely. Marks it reads: {speech}, <sounds>, (music). (checked 2026-12-27)

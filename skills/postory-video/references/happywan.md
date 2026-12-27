@@ -1,6 +1,6 @@
 # HappyWan: what is known of it
 
-- **HappyWan** (`happywan`): the default for a UGC video, one person talking to the camera; a real person from their own photo beside a product, a place and a voice, up to 45 s in one take. 2-45 s, 480p/720p/1080p, 9:16, 1:1, 16:9, sound on or off.
+- **HappyWan** (`happywan`): the default for a UGC video, one person talking to the camera; a real person from their own photo beside a product, a place and a voice, up to 45 s in one take; a video copied shot for shot from the clip itself, with another person, product or place in it. 2-45 s, 480p/720p/1080p, 9:16, 1:1, 16:9, sound on or off.
   Takes: a start frame and an end frame; up to 12 reference photos put into the scene; up to 5 reference videos to follow (each up to 45 s); up to 5 audio files it follows (together up to 45 s). Not: -. It carries a clip on by following its end as a reference video.
   Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first.
 
@@ -11,6 +11,7 @@ What was seen or read, with the day it was checked (a model changes: what a take
 - Speech goes in "quotes" or {braces} after who says it, sounds in <angle brackets>. It adds sound of its own where none is written: "No music" when none is wanted. (checked 2026-12-27)
 - Speaks new words in the voice of reference audio, lips synced. 2.5-3 words a second sound natural; past about 5 the last words are lost. (checked 2026-12-27)
 - Makes up to 45 s in one take, but a long take more often has a slip somewhere: past about 15 s short parts, joined, are the safer way. (checked 2026-12-27)
+- Copies a reference video shot for shot: the framing, camera, motion, cuts and timing, the sounds on the same seconds and, of a person talking, the words, the lips and the voice. It changes only what the prompt names, several things at once, and takes a clip with a real person in it. Large captions in the clip come out readable and in place; asked to go, some stay. (checked 2026-12-27)
 - Continuing a clip it extends the clip itself, of one past 15 s its last 15 s, and those seconds are paid too; that clip goes alone and keeps its person, place and voice by itself: with a voice sample, a photo or an Element beside it the scene starts over instead of going on. (checked 2026-12-13)
 - Weak at small print and at fine work of the hands: a large label, one hand action at a time. (checked 2026-12-13)
 - Slow: a short clip takes about 4 minutes, a long 1080p one up to half an hour. (checked 2026-12-13)
