@@ -12,7 +12,7 @@ Roll again or rewrite? The prompt already says the right thing: a bad roll, run 
 | A phone or tripod in the frame | It was named | Describe only what the camera sees |
 | Words nobody wrote, or said twice | A sound or a quote read aloud | Reword the sound; the line stands once |
 | The room changes between parts | No still of part 1, or words that differ from it | The still as a reference, its backdrop named as it shows it |
-| A slip somewhere in a long take | Its length | Trim it out, or make it in parts |
+| Something breaks in a long take | Its length | Trim it out, or make it again in parts of 10-15 s and join them |
 | Refused: may be related to copyright | A photorealistic person or a known look with no reference | A drawn reference Element, or another look |
 | Refused: a real person's photo | The model takes none | HappyWan with the photo as a reference, or Grok Imagine Lite with it as the start frame |
 
