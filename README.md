@@ -68,7 +68,7 @@ images and video. Step-by-step guides: <https://postory.io/features/mcp>.
   nothing to run locally). It gives your agent the Postory tools.
 - **The `postory` skill:** tells your agent which tool to use when, and the rules (such as asking you
   before it publishes now or sends replies).
-- **The `postory-video` skill:** plans and writes AI videos and pictures like a director (a shot plan with the odds,
+- **The `postory-video` skill:** plans and writes AI videos and pictures like a director (scripts, a shot list,
   prompts each model reads well, Elements for faces and products, a cheap draft, then 1080p) and makes them with the
   Postory tools. It is the Postory Agent's own Video Director, kept in step with Postory's models.
 - **Three slash commands:** `/postory:plan-week`, `/postory:reply-inbox`, `/postory:daily-brief`.

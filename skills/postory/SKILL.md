@@ -192,7 +192,8 @@ Each tool's own description has its arguments and answers; this skill says which
 12. **Tool connectors** (outside services the user connects to Postory's own chat, which reads them for posts:
     Social Scraper, Notion, Canva, Airtable, Miro, Trello, beehiiv, Descript, Zapier, any HTTPS MCP server; Settings → Connectors).
     You only manage them; their tools are not callable here (an AI app connects to those services itself).
-    `list_tool_connectors` (connections, their tools' `policy`, the `catalog`); `get_tool_connector_link` gives the
+    `list_tool_connectors` (connections, `tool_counts`, the `catalog`; with `connection_id`, that one's tools and their
+    `policy`); `get_tool_connector_link` gives the
     link where the user connects one, signing in to that service in the browser; `update_tool_connector` turns one
     on or off, renames it or sets a tool's policy (always, ask, off); `always` on a tool that can write, and
     approving a `review` (a tool changed), are the user's own, in Settings → Connectors; `disconnect_tool_connector`
