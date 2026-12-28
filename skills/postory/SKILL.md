@@ -252,6 +252,8 @@ voice); its `locations` are only offered — a scene with no place named: ask wh
   again with its `post_id` AND `connection_id` and a new time (`allow_republish=true` where `republish: true`).
   A post already published to that account is `already_published` (it names the account): schedule it again only
   when the user asks to repost (`allow_republish=true`).
+- `plan_ending` on a publish, schedule or `list_scheduled` answer: the plan or free month ends and nothing renews it,
+  so nothing is published after `ends_at`; tell the user, and offer `buy_url` only if present.
 - A failed delivery with `superseded: true` (`list_scheduled`, `get_publish_status`, `get_draft`'s `schedules`, a
   `publish_draft` retry) went out on that account later: history; never report it unsent or queue it again.
 - Pass an `idempotency_key` (a UUID) on a write you may retry.
