@@ -1,26 +1,32 @@
 # Our models, upscalers, edits and Elements
 
-Video models — what each is for, takes and does not take; about the credits a second at its default resolution, 9:16, sound on (the quote gives the exact price). What was learned about each is in its own card (references/seedance.md, references/happywan.md, references/grok-imagine.md):
-- **Seedance 2.6** (`bytedance/seedance-2.6`): the main model, best quality: realistic scenes, several shots in one clip, Elements, sound and dialogue. 4-30 s, 720p/1080p, 9:16, 1:1, 16:9, sound on or off.
-  Takes: a start frame and an end frame; up to 9 reference photos put into the scene; up to 3 reference videos to follow (each up to 15 s); up to 3 audio files it follows (together up to 15 s). Not: no photo of a real person (a made-up one only). It carries a clip on by following its end as a reference video.
-  Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first. About 38 credits/s.
-- **Seedance 2.6 Flash** (`bytedance/seedance-2.6-flash`): the main model's scenes for less than half its price and faster; small print can blur. 4-30 s, 720p/1080p, 9:16, 1:1, 16:9, sound on or off.
-  Takes: a start frame and an end frame; up to 9 reference photos put into the scene; up to 3 reference videos to follow (each up to 15 s); up to 3 audio files it follows (together up to 15 s). Not: no photo of a real person (a made-up one only). It carries a clip on by following its end as a reference video.
-  Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first. About 15 credits/s.
+Video models — what each is for, takes and does not take; about the credits a second at its default resolution, 9:16, sound on (the quote gives the exact price). What was learned about each is in its own card (references/kling.md, references/happywan.md, references/grok-imagine.md, references/seedance.md, references/kling-avatar.md):
+- **Kling 4 Flash** (`kling/v4/flash`): the quick, cheap one: a realistic clip in about a minute at 720p, real people from their photo too. 3-20 s, 720p, 9:16, 1:1, 16:9, sound on or off.
+  Takes: a start frame; up to 10 reference photos put into the scene; up to 5 reference videos to follow (each up to 20 s). Not: no end frame; no reference audio. It carries a clip on from its last frame (a new shot, the motion not followed).
+  Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first. About 14 credits/s.
 - **HappyWan** (`alibaba/happywan`): the default for a UGC video, one person talking to the camera; a real person from their own photo beside a product, a place and a voice, up to 45 s in one take; a video copied shot for shot from the clip itself, with another person, product or place in it. 2-45 s, 480p/720p/1080p, 9:16, 1:1, 16:9, sound on or off.
   Takes: a start frame and an end frame; up to 12 reference photos put into the scene; up to 5 reference videos to follow (each up to 45 s); up to 5 audio files it follows (together up to 45 s). Not: -. It carries a clip on by following its end as a reference video.
   Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first. About 8 credits/s.
+- **Kling 4** (`kling/v4`): Real people from their photo, speaking in your own voice. Faster than HappyWan, up to 1080p and 30 s. 3-30 s, 720p/1080p, 9:16, 1:1, 16:9, sound on or off.
+  Takes: a start frame and an end frame; up to 10 reference photos put into the scene; up to 5 reference videos to follow (each up to 30 s); up to 3 voice samples (5-30 s each) it speaks in. Not: -. It carries a clip on from its last frame (a new shot, the motion not followed).
+  Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first. About 24 credits/s.
 - **Grok Imagine Lite** (`x-ai/grok-imagine-video-1.5-lite`): the one for real people; the cheapest: brings a photo to life. 1-15 s, 480p/720p/1080p, 9:16, 1:1, 16:9, sound on or off.
   Takes: a start frame. Not: no end frame; no reference photos (a photo only as its start frame); no reference video; no reference audio. It carries a clip on from its last frame (a new shot, the motion not followed).
   Its prompt: as one paragraph, at most 2000 characters. About 4 credits/s.
+- **Seedance 2.6** (`bytedance/seedance-2.6`): the main model, best quality: realistic scenes, several shots in one clip, Elements, sound and dialogue. 4-30 s, 720p/1080p, 9:16, 1:1, 16:9, sound on or off.
+  Takes: a start frame and an end frame; up to 9 reference photos put into the scene; up to 3 reference videos to follow (each up to 15 s); up to 3 audio files it follows (together up to 15 s). Not: no photo of a real person (a made-up one only). It carries a clip on by following its end as a reference video.
+  Its prompt: in labelled blocks or as a paragraph, at most 10000 characters. Shows its price first. About 38 credits/s.
+- **Kling Avatar** (`fal-ai/kling-video/ai-avatar/v2/standard`): a talking photo: the photo speaks the given audio, lips synced, as long as the audio. 2-120 s, 720p, 9:16, 1:1, 16:9, always with sound.
+  Takes: one photo of who speaks and the audio they say (2-120 s), both needed; the clip is as long as the audio. Not: nothing else: no frames, no reference video, no continuing a clip. It does not carry a clip on.
+  Its prompt: as one paragraph, at most 2000 characters. Shows its price first. About 8 credits/s.
 
 Who takes what (cheapest first) — a model the chosen one cannot replace for a need is named from here:
-- a reference video: HappyWan, Seedance 2.6 Flash, Seedance 2.6
-- reference photos: HappyWan, Seedance 2.6 Flash, Seedance 2.6
-- reference audio: HappyWan, Seedance 2.6 Flash, Seedance 2.6
-- an end frame: HappyWan, Seedance 2.6 Flash, Seedance 2.6
-- a photo of a real person: Grok Imagine Lite, HappyWan
-- continuing a clip: Grok Imagine Lite, HappyWan, Seedance 2.6 Flash, Seedance 2.6
+- a reference video: HappyWan, Kling 4 Flash, Kling 4, Seedance 2.6
+- reference photos: HappyWan, Kling 4 Flash, Kling 4, Seedance 2.6
+- reference audio: HappyWan, Kling 4, Seedance 2.6
+- an end frame: HappyWan, Kling 4, Seedance 2.6
+- a photo of a real person: Grok Imagine Lite, HappyWan, Kling 4 Flash, Kling 4
+- continuing a clip: Grok Imagine Lite, HappyWan, Kling 4 Flash, Kling 4, Seedance 2.6
 
 Upscale to 1080p (the same take, sharper; sound kept):
 - ByteDance Standard (bytedance_standard): A modest quality boost, super cheap. Clips up to 180 s (over 30 s split into parts and joined back).
