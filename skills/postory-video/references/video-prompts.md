@@ -23,8 +23,8 @@ Easy to get wrong:
 - A phone, stand or tripod named in the prompt is drawn into the shot: describe what the camera sees ("a still frame at her eye level").
 - Verbs are read literally ("drops onto the ladder" is a jump). Left and right are the camera's.
 - A feeling is one or two visible signs (tight jaw, a slow smile); a genre word makes everyone act it out.
-- Words to read on screen come out garbled: added after, or drawn into a still used as a frame.
-- About 2.5 spoken words a second. Two people: who speaks, and that the other listens.
+- Words to read on screen: added after, or drawn into a still used as a frame.
+- Two people: who speaks, and that the other listens.
 
 Example (10 s, 9:16, @maya and @flowershop saved):
 [GOAL]

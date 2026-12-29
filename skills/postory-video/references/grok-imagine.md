@@ -5,6 +5,6 @@
   Its prompt: as one paragraph, at most 2000 characters.
 
 What was seen or read, with the day it was checked (a model changes: what a take shows now wins):
-- Takes a real person's photo as the start frame. It makes its own voice: describe the voice in words. (checked 2026-12-02)
-- Continuing a clip it starts on the clip's last frame, at its own look and voice. (checked 2026-12-09)
+- Continuing a clip it starts only on the clip's last frame and carries no sound over: describe the voice in words where it must match. (checked 2026-12-09)
 - Parts of one video go at 720p: at 480p a clip that starts on a frame comes out smaller than one from text, and the two cannot be joined. (checked 2026-12-09)
+- Takes a real person's photo as the start frame. It makes its own voice: describe the voice in words. (checked 2026-12-02)

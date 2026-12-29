@@ -5,5 +5,5 @@
   Its prompt: as one paragraph, at most 2000 characters. Shows its price first.
 
 What was seen or read, with the day it was checked (a model changes: what a take shows now wins):
-- Took the founder's real photo and their 14 s recording: the clip as long as the audio, its shape the photo's (so the photo is cropped to the asked shape first). (checked 2026-12-28)
-- The words are only how the person moves ("nods, smiles"); what is said is the audio. (checked 2026-12-28)
+- The prompt says only how the person moves ("nods, smiles"); what is said is the audio. (checked 2026-12-28)
+- Postory centre-crops the photo to the chosen shape (9:16 when none is set) before sending, so a photo of another shape loses its edges: pick the closest shape and keep the face well inside the crop. (checked 2026-12-28)
