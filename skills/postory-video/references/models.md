@@ -34,6 +34,7 @@ Upscale to 1080p (the same take, sharper; sound kept):
 
 Change inside a video (the same clip, its motion and sound kept; one change per run, say what stays):
 - FLUX Video Edit (flux): Change what your words say: add, remove or swap a thing, restyle the scene. Cheap. Clips 1-15 s, words only.
+- Gemini Omni Edit (omni): Rebuild the place, the look or the words over it from your words, same motion and sound. No real person's face. Clips 1-15 s, words only.
 - Kling 4 Flash Edit (kling): Swap a person or a thing for the one in your photo, same motion. Takes photos. Clips 3-20 s, up to 4 photos.
 
 Image models (default Nano Banana 3; each takes up to 3 photos):

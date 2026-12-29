@@ -2,13 +2,20 @@
 
 ## Which way
 
-A video made from theirs (a copy, "the same but with …", other people or another place in it, "like this one") follows the clip itself, as the reference video, by default: only it carries the original's shots, moves, timing, story and energy; stills and words alone leave the model to make up a different scene. Say in a line, with the price, that a cheaper way is stills and a description, fit only for a simple clip (one shot, little movement) and unpredictable: the result comes out only like the original. Without the clip only on their word, or when they want just its style or idea for a video of their own.
+A video made from theirs (a copy, "the same but with …", other people or another place in it, "like this one") follows the clip itself by default: only it carries the original's shots, moves, timing, story and energy; stills and words alone leave the model to make up a different scene. Say in a line, with the price, that a cheaper way is stills and a description, fit only for a simple clip (one shot, little movement) and unpredictable: the result comes out only like the original. Without the clip only on their word, or when they want just its style or idea for a video of their own.
+
+Following the clip goes one of two ways, the cheaper first:
+
+- **Changed in place** (`change_video`): the clip itself redrawn with what they asked changed, every shot, move, cut, second and sound kept, for a fraction of a new take's price. The way for a clip the changers take (`flux` (words only, 1-15 s, cheapest), `omni` (words only, 1-15 s, rebuilds the place and captions, no real face), `kling` (up to 4 photos, 3-20 s)) when what changes is said in words — another look for a person, another place, the words over it, a style — or a person or thing is put in from a photo on the changer that takes photos. Its prompt is a few plain sentences: what changes, each as it is to look, then that everything else stays exactly the same. Longer than they take: cut it at a change of scene with `edit_video`, change each piece with the same words, and join them.
+- **A new take following it** (the reference video, below): when one of theirs goes in by their Element or its voice, or when its words are to be said anew.
 
 ## Look before writing
 
 Look at it first (`read_video`, 3 credits for a short clip, or Social Scraper's get_video): its length and shape, who and what is in it, where the camera is and how it moves, what happens at each second and what it is all for (its joke or turn, who is shown what and how they take it), what is said and heard, what is written over it. A few lines of a summary are not looking: never plan the video, nor say you watched it, from them alone. What their clip shows is yours to find out, never a question to them: two readings that disagree, the one read from its frames is what happened.
 
 ## A copy
+
+A new take following the clip (the way above says when):
 
 - The clip itself goes in as the reference video: the model follows its shots, moves, timing and sounds, which words lose. No file yet: get it (from a link to a post, a connected Social Scraper gives the file's link (its get_media), and `attach_media_from_url` with no post_id takes it into their Media; none connected: ask them for the video's file, or to connect one that downloads by link). Never a copy from a description instead, unless they choose that.
 - HappyWan unless they name another; its card says how it follows a clip. The original's length, to the nearest second, and its shape. Its price, with the clip and without it, is the quote's (its reference_videos_credits the clip's part); never one worked out by you.

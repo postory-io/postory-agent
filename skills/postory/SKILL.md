@@ -46,7 +46,7 @@ Each tool's own description has its arguments and answers; this skill says which
    An account's own post settings go in `network_settings` (`{connection_id: {field: value}}`, its fields the
    `settings_schema` that `get_platform_rules` answers; `update_draft` changes only the fields sent, `null` clears one), e.g. a
    YouTube video's `title`, `privacy_status` and `made_for_kids` (required before it can go out), `tags`,
-   `category_id`, `notify_subscribers`, `has_paid_product_placement`, and its cover `thumbnail_media_id`: the `id` of a
+   `category_id`, `notify_subscribers`, `has_paid_product_placement`, `contains_synthetic_media` (realistic content made or changed with AI: YouTube labels it), and its cover `thumbnail_media_id`: the `id` of a
    JPEG or PNG from `list_media_library` (`type=image`; `save_media_to_library` adds a draft's image). The draft's
    `validation.issues` name a required setting still unset (`setting_required`). A field marked `x-postory-options`
    takes one of the account's own choices (a board): `get_platform_rules` with its `connection_id` lists them in
@@ -216,8 +216,9 @@ videos of another frame size, sound or codec end `failed`). Its `audio` lays mus
 it to the video's end, `fade_out` 2) or a voice-over (over) on it, trimmed or joined first by `edit_audio`.
 A video below 1080p recreated in 1080p: `upscale_video` (paid, the same two calls; the price of every upscaler).
 A long one is split, made in `parts` and joined back: tell the user `split_note` with the price.
-Something inside a video changed, its motion and sound kept (swap, add, remove, restyle; a photo of who or what
-goes in): `change_video` (paid, the same two calls; `flux` words only, `kling` with photos).
+Something inside a video changed, or a short clip copied with another person, place or caption, its shots, motion and
+sound kept (a photo of who or what goes in): `change_video` (paid, the same two calls; `flux` words only and cheapest,
+`omni` words only and rebuilds the place or captions but no real person's face, `kling` with photos).
 An AI image or video just made goes on a post like a library file: on a new post `asset_ids` of `create_draft`, in
 the same call. The `asset_id` of a library file,
 or of one attached without a `post_id`, is what `generate_image`, `generate_video` and the video tools take; a

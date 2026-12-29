@@ -40,7 +40,7 @@ Each tool's own description has its arguments and answers; this skill says which
    An account's own post settings go in `network_settings` (`{connection_id: {field: value}}`, its fields the
    `settings_schema` that `get_platform_rules` answers; `update_draft` changes only the fields sent, `null` clears one), e.g. a
    YouTube video's `title`, `privacy_status` and `made_for_kids` (required before it can go out), `tags`,
-   `category_id`, `notify_subscribers`, `has_paid_product_placement`, and its cover `thumbnail_media_id`: the `id` of a
+   `category_id`, `notify_subscribers`, `has_paid_product_placement`, `contains_synthetic_media` (realistic content made or changed with AI: YouTube labels it), and its cover `thumbnail_media_id`: the `id` of a
    JPEG or PNG from `list_media_library` (`type=image`; `save_media_to_library` adds a draft's image). The draft's
    `validation.issues` name a required setting still unset (`setting_required`). A field marked `x-postory-options`
    takes one of the account's own choices (a board): `get_platform_rules` with its `connection_id` lists them in
