@@ -152,7 +152,7 @@ Each tool's own description has its arguments and answers; this skill says which
    confirmation needed: do it and say what was queued. Move a time with `bulk_deliveries`
    `reschedule`, never cancel and re-create; cancel with `cancel_scheduled` (the post returns to drafts).
    **RSS feeds** (Settings → Feeds): `preview_feed` reads a URL, `create_feed` follows it for chosen accounts; each
-   new article becomes a Studio draft (17 credits each: a post and its link read) in `draft` or `queue` mode, or is
+   new article becomes a Studio draft (14 credits each on Claude Sonnet: a post and its link read) in `draft` or `queue` mode, or is
    scheduled automatically in `auto_publish` (needs the publish permission). `list_feeds`, `get_feed` (each item's
    draft `post_id`), `update_feed` (`is_active` false stops it), `check_feed` (read now), `delete_feed` (its drafts
    stay) — only when the user asks.
