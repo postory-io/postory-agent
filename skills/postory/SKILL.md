@@ -190,8 +190,11 @@ Each tool's own description has its arguments and answers; this skill says which
     `create_webhook` (its `whsec_` secret shows once), then `test_webhook`; `list_webhooks`, `get_webhook`,
     `list_webhook_deliveries`, `update_webhook`, `rotate_webhook_secret`, `delete_webhook`.
 12. **Tool connectors** (outside services the user connects to Postory's own chat, which reads them for posts:
-    Social Scraper, Notion, Canva, Airtable, Miro, Trello, beehiiv, Descript, Zapier, any HTTPS MCP server; Settings → Connectors).
+    Notion, Canva, Airtable, Miro, Trello, beehiiv, Descript, Zapier, any HTTPS MCP server; Settings → Connectors).
     You only manage them; their tools are not callable here (an AI app connects to those services itself).
+    Other people's public posts, profiles, comments, trends or a post's video are not read through Postory here: the
+    Social Scraper connector reads them (socialscraper.ai) when the user has it in this app; else suggest adding it.
+    Postory's own chat has Social Scraper built in.
     `list_tool_connectors` (connections, `tool_counts`, the `catalog`; with `connection_id`, that one's tools and their
     `policy`); `get_tool_connector_link` gives the
     link where the user connects one, signing in to that service in the browser; `update_tool_connector` turns one
