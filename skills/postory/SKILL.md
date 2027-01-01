@@ -80,8 +80,9 @@ Each tool's own description has its arguments and answers; this skill says which
    `attach_media_from_library`. `save_element` creates or changes one (files by `list_media_library` ids; links: `voice`, `locations`,
    `props`, `characters`), `delete_element` removes one, its images stay in the library (only when the user asks). **Sets**
    ("post to my launch set"): `list_sets` gives the accounts and setup the user saved under a name; `create_draft`
-   with `set` starts from one (what you send wins; say its `dropped_accounts` and `skipped`). `save_set` makes a
-   set from accounts or a draft, or changes only the fields sent, `delete_set` removes one (only when the user asks). **AI instructions**
+   or `update_draft` with `set` applies one: its text goes to its own accounts only, at the end of what is written
+   there, and nothing already in the post is replaced (say its `dropped_accounts` and `skipped`). `save_set` makes a
+   set from a draft or from accounts and any one thing to repeat (a comment, library files, settings, a text, an Auto-plug; no post text needed), or changes only the fields sent, `delete_set` removes one (only when the user asks). **AI instructions**
    (Settings → AI instructions and each account's page): `get_instructions` shows them, each account's bio,
    writing profile and posting language too; `update_instructions` changes only the fields sent (only when the
    user asks). **Notifications** (Settings → Notifications): `get_me`'s `notifications` shows which Postory emails
@@ -132,7 +133,7 @@ Each tool's own description has its arguments and answers; this skill says which
    shortens a period: give the user the `media_settings_url` or library link from the answer. An imported post's image: `get_post_media`.
    What an uploaded video says and shows, for its caption: `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
    A song or voice trimmed, a part cut out, joined, repeated to a `length` or faded: `edit_audio` (`parts` in order, each
-   a library or draft audio; free, at once) saves a new MP3 to the library.
+   a library or draft audio, or a video for its own sound; free, at once) saves a new MP3 to the library.
    A screenshot or picture on a branded background (margins, round corners, a shadow): `put_image_on_background`, never
    redrawn by an AI model (free, at once; `background`: one of their brand Elements, a library image or a ready-made `preset:`;
    "smaller margins", "take it off": the same tool on the result; `replace` for one already on a draft).
@@ -216,7 +217,7 @@ until it is done.
 Join, trim or cut the user's videos: `edit_video` (parts in order, each a library or draft video, whole or its
 seconds `start`-`end`; free, no confirmation; cut within half a second of the second asked;
 videos of another frame size, sound or codec end `failed`). Its `audio` lays music (`mode` under, `loop` true repeats
-it to the video's end, `fade_out` 2) or a voice-over (over) on it, trimmed or joined first by `edit_audio`.
+it to the video's end, `fade_out` 2) or a voice-over (over) on it, trimmed, joined or taken off another video first by `edit_audio`.
 A video below 1080p recreated in 1080p: `upscale_video` (paid, the same two calls; the price of every upscaler).
 A long one is split, made in `parts` and joined back: tell the user `split_note` with the price.
 Something inside a video changed, or a short clip copied with another person, place or caption, its shots, motion and

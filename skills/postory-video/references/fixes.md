@@ -19,4 +19,5 @@ Roll again or rewrite? The prompt already says the right thing: a bad roll, run 
 - They love the take but not the ending: trim it (`edit_video`) just before; a new ending is a clip that starts on a still of the last kept second (`save_video_frame`; on a model that takes no real person only with no person in it), or `generate_video` with continue_video the kept take; then join.
 - They love the middle: trim to it and make a short new beginning.
 - One thing wrong in a take they love: change just that in it (`change_video`); say what stays.
+- Only the music is wrong: nobody speaks, lay another in its place, free; somebody speaks, references/video-sound.md says what keeps the words.
 - They like an accident: write it into the prompt, or it will not come back.

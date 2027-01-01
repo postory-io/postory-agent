@@ -58,8 +58,9 @@ Each tool's own description has its arguments and answers; this skill says which
    `save_skill` creates or changes one (its cover: `cover_asset_id`, an image of `list_media_library`; `""` removes
    it), `delete_skill` removes one (only when the user asks). **Sets**
    ("post to my launch set"): `list_sets` gives the accounts and setup the user saved under a name; `create_draft`
-   with `set` starts from one (what you send wins; say its `dropped_accounts` and `skipped`). `save_set` makes a
-   set from accounts or a draft, or changes only the fields sent, `delete_set` removes one (only when the user asks). **AI instructions**
+   or `update_draft` with `set` applies one: its text goes to its own accounts only, at the end of what is written
+   there, and nothing already in the post is replaced (say its `dropped_accounts` and `skipped`). `save_set` makes a
+   set from a draft or from accounts and any one thing to repeat (a comment, library files, settings, a text; no post text needed), or changes only the fields sent, `delete_set` removes one (only when the user asks). **AI instructions**
    (Settings → AI instructions and each account's page): `get_instructions` shows them, each account's bio,
    writing profile and posting language too; `update_instructions` changes only the fields sent (only when the
    user asks). **Notifications** (Settings → Notifications): `get_me`'s `notifications` shows which Postory emails
@@ -99,7 +100,7 @@ Each tool's own description has its arguments and answers; this skill says which
    `update_media_settings` (default folder, a longer auto-delete period). No tool deletes a library file or
    shortens a period: give the user the `media_settings_url` or library link from the answer. An imported post's image: `get_post_media`.
    A song or voice trimmed, a part cut out, joined, repeated to a `length` or faded: `edit_audio` (`parts` in order, each
-   a library or draft audio; free, at once) saves a new MP3 to the library.
+   a library or draft audio, or a video for its own sound; free, at once) saves a new MP3 to the library.
    A screenshot or picture on a branded background (margins, round corners, a shadow): `put_image_on_background`, never
    redrawn by an AI model (free, at once; `background`: a library image or a ready-made `preset:`;
    "smaller margins", "take it off": the same tool on the result; `replace` for one already on a draft).

@@ -28,7 +28,7 @@ On a hero whose video model takes only the untouched drawing (its card says so),
 
 A character's own Voice Element goes with them by itself (nobody speaks in the clip: no_speech true keeps it out); unasked, put in no other saved voice. A new one is a clean 5-12 s sample of only that voice (20-25 words of natural speech in the language and accent of their videos, no music; `generate_voice`, or any MP3 or WAV uploaded to their Postory Media), saved with its text saying the voice in words (`save_element` with category=voice and the audio's asset_id) and linked to its character (`save_element` with `voice`, `locations` or `props` on the character, or `characters` on the voice, place or prop).
 
-In the prompt, where the person speaks: "Maya - @maya looks into the camera and says, in the exact voice and accent of @maya-voice: 'Coffee first.'" (never "lip-sync to the audio": that loses the voice). A model that takes reference audio speaks in it, the others take only its words.
+In the prompt, where the person speaks: "Maya - @maya looks into the camera and says, in the exact voice and accent of @maya-voice: 'Coffee first.'" (never "lip-sync to the audio": that loses the voice). A model that takes a voice speaks in it, the others take only its words; a copy of a clip on HappyWan keeps the original's voice (references/video-sound.md).
 
 ## Places
 
