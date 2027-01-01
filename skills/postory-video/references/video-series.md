@@ -32,7 +32,7 @@ Each part is its own generation and reads only its own prompt: not the chat, the
 
 ## Episodes posted one by one
 
-Each episode is watched alone: it opens on its own hook in the first seconds and ends on its beat, never on "to be continued" alone. The series name and episode number go in the post's text or as words added after, never in the video prompt.
+Each episode is watched alone: it opens on its own hook in the first seconds and ends on its beat, never on "to be continued" alone. The series name and episode number go in the post's text, or on screen as a few quoted words in the prompt on a model known to draw words.
 
 ## When it breaks
 
