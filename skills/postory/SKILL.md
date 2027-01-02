@@ -134,6 +134,8 @@ Each tool's own description has its arguments and answers; this skill says which
    What an uploaded video says and shows, for its caption: `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
    A song or voice trimmed, a part cut out, joined, repeated to a `length` or faded: `edit_audio` (`parts` in order, each
    a library or draft audio, or a video for its own sound; free, at once) saves a new MP3 to the library.
+   `keep` `music` takes the voice out of it, `keep` `voice` leaves the voice alone: paid by its seconds (26 s: 3 credits, a
+   minute: 7, five at most), once an edit; `pending`: the same call again.
    A screenshot or picture on a branded background (margins, round corners, a shadow): `put_image_on_background`, never
    redrawn by an AI model (free, at once; `background`: one of their brand Elements, a library image or a ready-made `preset:`;
    "smaller margins", "take it off": the same tool on the result; `replace` for one already on a draft).

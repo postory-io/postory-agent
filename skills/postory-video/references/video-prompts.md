@@ -7,7 +7,7 @@ The model reads this prompt and the files beside it, nothing else: not the chat,
 - A reference photo shows how a thing looks: say what it is for ("reference photo 2 is the room"), not what is in it. Write only what should differ from it. With a start frame write only what moves, the camera and the sound.
 - Be exact where the story turns on it (whose hand, what ends where, who says which words) and leave the rest to the model.
 - Shots with their seconds, adding up to the clip's length: "Shot 1 (0-4 s): …". A shot shorter than a second, or two events in one shot, gets squeezed. One unbroken take: say so once.
-- Length: about 200-400 characters for each second (a 10 s clip with three actions, 2,000-4,000), less for a still mood or one small motion. A short part that writes out shared lines runs longer; past about 3,000 characters for 5 s, cut what is said twice.
+- Length: about 200-400 characters for each second (a 10 s clip with three actions, 2,000-4,000), less for a still mood or one small motion, and never past the most its model's line says. A short part that writes out shared lines runs longer; past about 3,000 characters for 5 s, cut what is said twice.
 - A take came back wrong: replace the sentence that caused it. A prompt that only grows squeezes the action.
 
 For several shots with people and things to keep straight, this layout reads well on a model that takes labelled blocks; drop a block with nothing to say, and use a plain paragraph for one small motion:
