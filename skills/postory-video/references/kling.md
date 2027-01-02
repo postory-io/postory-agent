@@ -9,8 +9,8 @@
 
 What was seen or read, with the day it was checked (a model changes: what a take shows now wins):
 - Takes a real person's photo as a reference and keeps the face close to it. Its voice is always a stock one: it cannot speak in the user's own voice (Kling 4 can). (checked 2026-12-28)
-- Always makes sound: speech, effects and, asked in words, music, sung too. Following a reference video it may bring that video's music along (seen once). A clip asked silent has its sound taken off afterwards, at the same price. (checked 2027-01-01)
+- Always makes sound: speech, effects and, asked in words, music, sung too. The music of a reference video comes along, asked or not: the same tune, near the recording or less close (both takes tried). A clip asked silent has its sound taken off afterwards, at the same price. (checked 2027-01-02)
 - Follows a scene written as timed shots well (a 15 s scene with a pan, a ball and a miss came out as written). With a person talking it tends to repeat one hand gesture: give the hands something to do. (checked 2026-12-28)
-- Always makes sound: beside a voice sample it makes the noises and, asked in words, music of its own; given music it does not take. A clip asked silent has its sound taken off afterwards, at the same price. (checked 2027-01-01)
+- Always makes sound: beside a voice sample it makes the noises and, asked in words, music of its own. A music file it does not take, but the music of a reference video comes along, asked or not: the same tune, near the recording or played anew (both takes tried). A clip asked silent has its sound taken off afterwards, at the same price. (checked 2027-01-02)
 - Takes a real person's photo as a reference with natural hands, and speaks in a voice made from their own sample (a 14 s one came out about as close as HappyWan's). Once it added a word that was not written: check the spoken line. (checked 2026-12-28)
 - With several voice samples, the prompt says which person speaks with which voice. (checked 2026-12-28)

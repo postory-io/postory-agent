@@ -51,7 +51,7 @@ Read references/video-copy.md before you plan or price it: whether it follows th
 
 - It may be any kind of video, never a person talking to the camera by habit: read references/video-scripts.md first. All of it in ONE plain code block, in English unless they name the clip's language, so it copies whole: no bold, bullets or emoji inside; your talk, the model and the price stand outside it.
 - Detailed, with only what this video has: the title and length; who or what it is about and each place, in enough detail to draw (made up when they gave none, or their Element by @name; no person added to a video about a thing or a place); the look; then the shots by seconds with the camera, what happens, the exact words said and the sound. The action and the words in their real order; about 2.5 spoken words a second.
-- A brand or unusual name in spoken words is written as it sounds ("Clawd" for Claude, "Post-tory" for Postory). Words to read on screen (a caption, a notification, a sign) are lines of their own, "TEXT ON SCREEN", exact, with their place and seconds: the prompt takes them as the video prompts part says, never drops them.
+- A brand or unusual name in spoken words is written as it sounds ("Clawd" for Claude, "Post-tory" for Postory). Words to read on screen that nobody says (a title, a notification, a sign) are lines of their own, "TEXT ON SCREEN", exact, with their place and seconds: the prompt takes them as the video prompts part says, never drops them. Subtitles of speech, even ones their instructions want bold on screen, are never the video model's (it garbles letters): the prompt says "No subtitles or captions." and, once the clip is done, they go on it (`edit_video` with captions, free) unasked.
 
 ## What they ask, and the call that does it
 

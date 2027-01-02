@@ -11,6 +11,7 @@ Roll again or rewrite? The prompt already says the right thing: a bad roll, run 
 | Clowning | A genre word | The feeling's visible signs |
 | A phone or tripod in the frame | It was named | Describe only what the camera sees |
 | Words nobody wrote, or said twice | A sound or a quote read aloud | Reword the sound; the line stands once |
+| Words drawn in the picture come out garbled or misspelled | The video model drew the letters | No change or remake cleans drawn letters: make it again with "No subtitles or captions." and lay real ones (`edit_video` with captions, free); a few words nobody says, as the video prompts part says |
 | The room changes between parts | No still of part 1, or words that differ from it | The still as a reference, its backdrop named as it shows it |
 | Something breaks in a long take | Its length | Trim it out, or make it again in parts of 10-15 s and join them |
 | Refused: may be related to copyright | A photorealistic person or a known look with no reference | A drawn reference Element, or another look |
