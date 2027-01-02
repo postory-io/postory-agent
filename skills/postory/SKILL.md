@@ -131,7 +131,8 @@ Each tool's own description has its arguments and answers; this skill says which
    The library itself: `save_media_folder` and `delete_media_folder` (its files stay), `update_library_media` (move, order, keep, rename a file, its own alt),
    `update_media_settings` (default folder, a longer auto-delete period). No tool deletes a library file or
    shortens a period: give the user the `media_settings_url` or library link from the answer. An imported post's image: `get_post_media`.
-   What an uploaded video says and shows, for its caption: `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
+   What an uploaded video says and shows, for its caption, or what an audio holds (where a song's chorus and best part
+   start, the words of a recording): `read_video` (`asset_id`; 3 to 18 credits by length, once a file).
    A song or voice trimmed, a part cut out, joined, repeated to a `length` or faded: `edit_audio` (`parts` in order, each
    a library or draft audio, or a video for its own sound; free, at once) saves a new MP3 to the library.
    `keep` `music` takes the voice out of it, `keep` `voice` leaves the voice alone: paid by its seconds (26 s: 3 credits, a
