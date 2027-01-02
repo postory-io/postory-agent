@@ -156,7 +156,8 @@ Each tool's own description has its arguments and answers; this skill says which
    `reschedule`, never cancel and re-create; cancel with `cancel_scheduled` (the post returns to drafts).
    **RSS feeds** (Settings → Feeds): `preview_feed` reads a URL, `create_feed` follows it for chosen accounts; each
    new article becomes a Studio draft (14 credits each on Claude Sonnet: a post and its link read) in `draft` or `queue` mode, or is
-   scheduled automatically in `auto_publish` (needs the publish permission). `list_feeds`, `get_feed` (each item's
+   scheduled automatically in `auto_publish` (needs the publish permission; a network that needs a photo or video
+   is not scheduled, and the item's `error` says so). `list_feeds`, `get_feed` (each item's
    draft `post_id`), `update_feed` (`is_active` false stops it), `check_feed` (read now), `delete_feed` (its drafts
    stay) — only when the user asks.
 7. **Calendar.** "My calendar" / "what's scheduled" is Postory's: `list_scheduled` (`since`/`until`; `include` adds
@@ -220,6 +221,8 @@ Join, trim or cut the user's videos: `edit_video` (parts in order, each a librar
 seconds `start`-`end`; free, no confirmation; cut within half a second of the second asked;
 videos of another frame size, sound or codec end `failed`). Its `audio` lays music (`mode` under, `loop` true repeats
 it to the video's end, `fade_out` 2) or a voice-over (over) on it, trimmed, joined or taken off another video first by `edit_audio`.
+Captions, another shape or speed of a finished video are the same free call, one whole video too: `captions` writes its
+speech over it (`text`: the script's own words or a translation), `aspect_ratio` (`crop` fills the frame), `speed` 0.5-2.
 A video below 1080p recreated in 1080p: `upscale_video` (paid, the same two calls; the price of every upscaler).
 A long one is split, made in `parts` and joined back: tell the user `split_note` with the price.
 Something inside a video changed, or a short clip copied with another person, place or caption, its shots, motion and
